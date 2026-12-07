@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# Gambar & aset boleh diindeks
+User-agent: Googlebot-Image
+Allow: /
+
 Sitemap: https://sansauto.com/sitemap.xml
