@@ -1,0 +1,2369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#f26522" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="format-detection" content="telephone=no" />
+<meta name="color-scheme" content="light only" />
+<title>SANS Auto Four Wheel Drive — Bengkel Mobil Gondangrejo, Karanganyar</title>
+<meta name="description" content="SANS Auto Four Wheel Drive: bengkel mobil & 4WD di Gondangrejo, Karanganyar. Servis berkala, tune up, ganti oli, kaki-kaki, AC, scanner OBD, dan perawatan mobil 4x4. Jl. Cempaka Raya Gang Goib, Balong, Wonorejo. Hubungi lewat WhatsApp." />
+<meta name="theme-color" content="#ffffff" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/logo-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/brand/logo-64.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/logo-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/brand/logo-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:title" content="SANS Auto Four Wheel Drive — Bengkel Mobil Karanganyar" />
+<meta property="og:description" content="Servis cepat, harga jujur, tuntas sampai akar masalah. Jl. Cempaka Raya Gang Goib, Balong, Wonorejo, Gondangrejo, Karanganyar." />
+<style>
+  :root{
+    --ink:#ffffff;
+    --ink-2:#f7f2ea;
+    --ink-3:#f3ece3;
+    --line:rgba(24,16,8,.10);
+    --txt:#1c1712;
+    --muted:#6e6660;
+    --acc:#f26522;
+    --acc-2:#e08a00;
+    --green:#25d366;
+    --radius:18px;
+    --shadow:0 24px 60px -24px rgba(120,62,18,.16);
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--ink);color:var(--txt);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,h4{line-height:1.15;margin:0 0 .5em;letter-spacing:-.02em;font-weight:800}
+  h1{font-size:clamp(2.1rem,5.4vw,4rem)}
+  h2{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+  h3{font-size:1.12rem;letter-spacing:-.01em}
+  p{margin:0 0 1em}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:9px;font-size:.74rem;font-weight:800;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--acc-2);margin-bottom:14px;
+  }
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--acc);border-radius:2px}
+  .lead{color:var(--muted);font-size:1.03rem;max-width:62ch}
+
+  /* ---------- TOPBAR ---------- */
+  .topbar a{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+  .topbar{background:linear-gradient(90deg,#f26522,#f59e0b 60%,#e08a00);border-bottom:1px solid rgba(0,0,0,.06);font-size:.79rem;color:#fff}
+  .topbar .wrap{display:flex;gap:18px;justify-content:space-between;align-items:center;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+  .topbar span{display:inline-flex;align-items:center;gap:7px;color:#fff;font-weight:700}
+  .dot{width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px rgba(30,25,20,.36)}
+
+  /* ---------- NAV ---------- */
+  header.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.90);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:74px}
+  .brand{display:flex;align-items:center;gap:11px}
+  .brand svg{flex:0 0 auto}
+  .brand .logoimg{
+    width:56px;height:56px;flex:0 0 auto;border-radius:50%;display:block;
+    filter:drop-shadow(0 4px 12px rgba(242,101,34,.22))
+  }
+  .brand .bt{display:flex;flex-direction:column;justify-content:center;min-width:0}
+  .brand .bn{white-space:nowrap}
+  .brand .logoimg.sm{width:38px;height:38px}
+  .brand .bn{font-weight:900;font-size:1.3rem;letter-spacing:-.005em;line-height:1.07}
+  .brand .bs{font-size:.7rem;letter-spacing:.06em;color:#8b8179;font-weight:800;margin-top:2px}
+  .menu{display:flex;gap:2px;align-items:center;flex-wrap:nowrap}
+  .menu a{font-size:.85rem;font-weight:700;color:#3a332d;padding:8px 10px;border-radius:9px;transition:.2s;white-space:nowrap}
+  .menu a:hover{background:rgba(242,101,34,.10);color:#c2410c}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-weight:800;font-size:.92rem;padding:13px 22px;border-radius:999px;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+    white-space:nowrap;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-acc{background:linear-gradient(135deg,var(--acc),#ea580c);color:#fff6ec;box-shadow:0 12px 28px -12px rgba(255,106,19,.9)}
+  .btn-acc:hover{box-shadow:0 16px 34px -10px rgba(255,106,19,1);transform:translateY(-1px)}
+  .btn-wa{background:var(--green);color:#064e2b;box-shadow:0 12px 28px -14px rgba(18,179,86,.45)}
+  .btn-wa:hover{transform:translateY(-1px)}
+  .btn-ghost{border-color:rgba(24,16,8,.18);color:#1c1712;background:#fff}
+  .btn-ghost:hover{background:#fff4e8;border-color:rgba(242,101,34,.45);color:#c2410c}
+  .burger{display:none;width:44px;height:44px;border-radius:11px;border:1px solid rgba(24,16,8,.14);background:#fff;color:#1c1712;font-size:1.2rem;cursor:pointer}
+  .mobmenu{display:none;border-top:1px solid var(--line);background:#fff4e8}
+  .mobmenu.open{display:block}
+  .mobmenu a{display:block;padding:13px 20px;border-bottom:1px solid var(--line);font-weight:600;color:#3f3a35}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;min-height:min(88vh,730px);display:flex;align-items:center;overflow:hidden;isolation:isolate}
+  .hero .bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center}
+  .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(255,252,248,.98) 0%,rgba(255,250,244,.96) 34%,rgba(255,248,240,.72) 62%,rgba(255,248,240,.28) 100%),linear-gradient(0deg,#ffffff 1%,rgba(255,255,255,.35) 26%,transparent 50%)}
+  .hero .wrap{padding-top:76px;padding-bottom:86px}
+  .hero h1 span{color:var(--acc)}
+  .hero .lead{font-size:clamp(1rem,1.6vw,1.16rem);color:#4a423a;max-width:56ch;font-weight:500}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+  .tag{
+    display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-family:inherit;
+    transition:transform .18s,box-shadow .18s,border-color .18s,background .18s;
+  }
+  .tag:hover{transform:translateY(-2px);border-color:var(--acc);box-shadow:0 12px 24px -14px rgba(200,90,20,.6)}
+  .tag:active{transform:scale(.98)}
+  .tag:focus-visible{outline:3px solid rgba(242,101,34,.45);outline-offset:2px}
+  .tag .tic{color:#12b356;font-weight:900;line-height:1}
+  .tag-hot{background:#fff4ea !important;border-color:rgba(242,101,34,.55) !important;color:#9a3412}
+  .tag-hot .tic{color:#f26522}
+  .tag .tmore{
+    font-size:.62rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;
+    background:#f26522;color:#fff;padding:3px 7px;border-radius:999px;margin-left:2px;line-height:1.3
+  }
+  .tag-hot .tmore{background:#c2410c}
+  /* ---------- DATA PANEL (dari badge) ---------- */
+  .info-overlay{
+    position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:18px;
+    background:rgba(28,18,10,.55);backdrop-filter:blur(6px);
+    opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s;
+  }
+  .info-overlay.open{opacity:1;visibility:visible}
+  .info-card{
+    width:min(640px,100%);max-height:min(86vh,760px);overflow-y:auto;
+    background:#fff;border-radius:22px;border:1px solid rgba(24,16,8,.10);
+    box-shadow:0 40px 90px -30px rgba(60,30,5,.55);
+    transform:translateY(16px) scale(.97);transition:transform .25s cubic-bezier(.2,.9,.3,1.2)
+  }
+  .info-overlay.open .info-card{transform:none}
+  .info-head{
+    display:flex;gap:14px;align-items:flex-start;padding:22px 22px 18px;
+    background:linear-gradient(135deg,#fff4ea,#fffaf4);border-bottom:1px solid rgba(24,16,8,.08);
+    position:sticky;top:0;border-radius:22px 22px 0 0;z-index:2
+  }
+  .info-head .ico{width:46px;height:46px;border-radius:13px;flex:0 0 auto}
+  .info-head h3{margin:0 0 3px;font-size:1.12rem;color:#1c1712}
+  .info-head p{margin:0;font-size:.84rem;color:#6b625a;line-height:1.5}
+  .info-close{
+    margin-left:auto;flex:0 0 auto;width:36px;height:36px;border-radius:50%;cursor:pointer;
+    border:1px solid rgba(24,16,8,.14);background:#fff;color:#57514a;font-size:1rem;font-weight:800;
+    display:grid;place-items:center;transition:.18s
+  }
+  .info-close:hover{background:#fff1e2;color:#c2410c;border-color:rgba(242,101,34,.5)}
+  .info-body{padding:20px 22px 22px}
+  .info-body ul{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+  .info-body li{display:flex;gap:11px;align-items:flex-start;font-size:.89rem;color:#3f3a35;line-height:1.55}
+  .info-body li .b{
+    flex:0 0 auto;width:9px;height:9px;margin-top:7px;border-radius:2px;background:var(--acc);transform:rotate(45deg)
+  }
+  .info-body li b{color:#1c1712}
+  .info-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 0}
+  .info-facts div{
+    background:#fff8f0;border:1px solid rgba(242,101,34,.20);border-radius:12px;padding:11px 12px;text-align:center
+  }
+  .info-facts b{display:block;font-size:1.05rem;color:#c2410c;line-height:1.2}
+  .info-facts small{display:block;font-size:.68rem;color:#7a726a;font-weight:700;letter-spacing:.03em;margin-top:2px}
+  .info-price{
+    margin-top:16px;border:1px solid rgba(24,16,8,.09);border-radius:12px;overflow:hidden;font-size:.85rem
+  }
+  .info-price table{width:100%;border-collapse:collapse;min-width:0}
+  .info-price td{padding:9px 13px;border-bottom:1px solid rgba(24,16,8,.07);color:#3f3a35}
+  .info-price tr:last-child td{border-bottom:none}
+  .info-price td:last-child{text-align:right;font-weight:800;color:#c2410c;white-space:nowrap}
+  .info-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
+  .info-actions .btn{flex:1 1 auto;padding:12px 16px;font-size:.85rem}
+  .info-note{margin:14px 0 0;font-size:.75rem;color:#8e847c;line-height:1.55}
+  @media (max-width:520px){
+    .info-head{padding:18px 16px 15px}
+    .info-body{padding:16px}
+    .info-facts{grid-template-columns:1fr 1fr}
+    .info-card{max-height:88vh;border-radius:18px}
+    .info-head{border-radius:18px 18px 0 0}
+    .tag{font-size:.74rem;padding:7px 11px}
+  }
+  .tag{font-size:.77rem;font-weight:800;letter-spacing:.03em;padding:8px 14px;border-radius:999px;border:1px solid rgba(242,101,34,.30);background:#fff;color:#3a332d;backdrop-filter:blur(6px);box-shadow:0 6px 16px -12px rgba(120,62,18,.55)}
+  .rating{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:.85rem;color:#57514a}
+  .stars{color:var(--acc-2);letter-spacing:2px;font-size:.95rem}
+
+  /* ---------- SUPERVISOR ---------- */
+  .sup-bar{
+    display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px;
+    background:#fff;border:1px solid rgba(24,16,8,.10);border-radius:999px;
+    padding:7px 8px 7px 14px;box-shadow:0 14px 30px -22px rgba(120,62,18,.65)
+  }
+  .sup-lbl{
+    font-size:.6rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#9a3412;
+    background:#fff1e2;border:1px solid rgba(242,101,34,.3);border-radius:999px;padding:4px 9px
+  }
+  .sup-name{font-size:.84rem;font-weight:900;color:#1c1712}
+  .sup-tel{display:inline-flex;align-items:center;gap:6px;font-size:.84rem;font-weight:800;color:#c2410c}
+  .sup-tel:hover{color:#9a3412;text-decoration:underline;text-underline-offset:3px}
+  .sup-wa{
+    display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,#12b356,#25d366);
+    color:#fff;font-size:.76rem;font-weight:900;padding:7px 12px;border-radius:999px;letter-spacing:.04em
+  }
+  .sup-wa:hover{filter:brightness(1.06)}
+  @media (max-width:560px){
+    .sup-bar{gap:7px;padding:8px 10px;border-radius:16px;width:100%}
+    .sup-name,.sup-tel{font-size:.8rem}
+  }
+
+  /* ---------- TRUST STRIP ---------- */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fff6ec,#ffffff)}
+  .strip .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line)}
+  .strip .cell{background:#fffaf4;padding:24px 20px;display:flex;gap:13px;align-items:flex-start}
+  .strip .cell b{display:block;font-size:.94rem;color:#1c1712;margin-bottom:2px}
+  .strip .cell small{color:var(--muted);font-size:.79rem;line-height:1.5;display:block}
+  .ico{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:rgba(255,106,19,.13);border:1px solid rgba(242,101,34,.24);flex:0 0 auto}
+
+  /* ---------- SECTION ---------- */
+  section{padding:88px 0;position:relative}
+  .sect-head{max-width:720px;margin-bottom:44px}
+  .sect-head.center{max-width:660px;margin-left:auto;margin-right:auto;text-align:center}
+  .sect-head.center .eyebrow{justify-content:center}
+
+  /* ---------- SERVICES ---------- */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{position:relative;background:#fff;border:1px solid rgba(24,16,8,.09);border-radius:var(--radius);padding:26px 24px 24px;transition:transform .25s,border-color .25s,box-shadow .25s;overflow:hidden;box-shadow:0 10px 28px -22px rgba(120,62,18,.55)}
+  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,var(--acc),transparent);opacity:0;transition:.25s}
+  .card:hover{transform:translateY(-4px);border-color:rgba(242,101,34,.32);box-shadow:var(--shadow)}
+  .card:hover::before{opacity:1}
+  .card .ico{width:46px;height:46px;border-radius:13px;margin-bottom:16px}
+  .card p{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+  .card ul{margin:0;padding:0;list-style:none;font-size:.84rem;color:#5b544c}
+  .card ul li{padding:5px 0 5px 20px;position:relative}
+  .card ul li::before{content:"";position:absolute;left:2px;top:13px;width:7px;height:7px;border-radius:2px;background:var(--acc);transform:rotate(45deg)}
+
+  /* ---------- WHY / SPLIT ---------- */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+  .split img{border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .why-list{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:16px}
+  .why-list li{display:flex;gap:14px;align-items:flex-start}
+  .why-list .num{
+    flex:0 0 auto;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+    background:rgba(242,101,34,.12);border:1px solid rgba(242,101,34,.26);color:var(--acc-2);
+    font-weight:900;font-size:.82rem;
+  }
+  .why-list b{display:block;color:#1c1712;font-size:.95rem}
+  .why-list span{color:var(--muted);font-size:.87rem}
+
+  /* ---------- PRICE ---------- */
+  .price-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#ffffff}
+  table{width:100%;border-collapse:collapse;min-width:560px;font-size:.9rem}
+  thead th{text-align:left;padding:16px 20px;background:#fff1e2;color:#fff6ec;font-size:.76rem;letter-spacing:.11em;text-transform:uppercase;border-bottom:1px solid rgba(24,16,8,.10);white-space:nowrap}
+  tbody td{padding:15px 20px;border-bottom:1px solid rgba(24,16,8,.06);color:#c7cedb}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:hover td{background:rgba(242,101,34,.06)}
+  td.pr{font-weight:800;color:var(--acc-2);white-space:nowrap}
+  .note{margin-top:14px;font-size:.79rem;color:#857b72}
+
+  /* ---------- STEPS ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+  .step{background:#ffffff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative}
+  .step .n{font-size:2.1rem;font-weight:900;color:rgba(242,101,34,.22);line-height:1;margin-bottom:10px;letter-spacing:-.04em}
+  .step h3{font-size:.98rem;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:.85rem;margin:0}
+
+  /* ---------- GALLERY ---------- */
+  .gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px}
+  .gal figure{margin:0;position:relative;overflow:hidden;border-radius:var(--radius);border:1px solid var(--line)}
+  .gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s;aspect-ratio:4/3}
+  .gal figure:first-child img{aspect-ratio:4/3.55}
+  .gal figure:hover img{transform:scale(1.05)}
+  .gal figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:34px 16px 13px;font-size:.8rem;font-weight:700;
+    background:linear-gradient(0deg,rgba(28,20,12,.90),transparent);color:#fff
+  }
+
+  /* ---------- SOSIAL MEDIA ---------- */
+  .sos-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:stretch}
+  .sos-card{
+    position:relative;overflow:hidden;border-radius:22px;padding:30px;
+    background:linear-gradient(135deg,#1877f2,#0e5fd8 55%,#0b4fb8);
+    color:#fff;box-shadow:0 26px 56px -26px rgba(11,79,184,.6);
+    display:flex;flex-direction:column;justify-content:space-between;gap:20px
+  }
+  .sos-card::after{
+    content:"";position:absolute;right:-70px;bottom:-90px;width:280px;height:280px;border-radius:50%;
+    background:rgba(255,255,255,.10)
+  }
+  .sos-card::before{
+    content:"";position:absolute;right:40px;top:-80px;width:180px;height:180px;border-radius:50%;
+    background:rgba(255,255,255,.07)
+  }
+  .sos-top{display:flex;align-items:center;gap:14px;position:relative;z-index:1}
+  .sos-av{
+    width:56px;height:56px;border-radius:16px;background:#fff;display:grid;place-items:center;flex:0 0 auto;
+    box-shadow:0 10px 24px -12px rgba(0,0,0,.4)
+  }
+  .sos-card h3{color:#fff;margin:0;font-size:1.22rem;letter-spacing:-.01em}
+  .sos-card .sub{color:rgba(255,255,255,.82);font-size:.82rem;font-weight:700;margin:2px 0 0}
+  .sos-card p.lead{color:rgba(255,255,255,.92);font-size:.92rem;margin:0;position:relative;z-index:1;max-width:46ch}
+  .sos-actions{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+  .sos-btn{
+    display:inline-flex;align-items:center;gap:9px;background:#fff;color:#0e5fd8;font-weight:900;font-size:.9rem;
+    padding:13px 20px;border-radius:999px;transition:transform .18s,box-shadow .18s;
+    box-shadow:0 14px 28px -16px rgba(0,0,0,.5)
+  }
+  .sos-btn:hover{transform:translateY(-2px);box-shadow:0 18px 34px -14px rgba(0,0,0,.55)}
+  .sos-btn.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45);box-shadow:none}
+  .sos-btn.ghost:hover{background:rgba(255,255,255,.24)}
+  .sos-side{display:grid;gap:14px;align-content:start}
+  /* Galeri foto di bawah judul Facebook */
+  .fb-gal{margin:0 0 22px}
+  .fb-gal-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+  .fb-gal-head h3{font-size:1rem;margin:0;color:#1c1712;letter-spacing:-.01em}
+  .fb-gal-head span{font-size:.82rem;color:#6b625a;font-weight:700}
+  .fb-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .fb-ph{position:relative;padding:0;border:0;cursor:pointer;border-radius:14px;overflow:hidden;background:#f4ece4;
+    aspect-ratio:4/3;box-shadow:0 10px 24px -18px rgba(120,62,18,.7);transition:transform .2s,box-shadow .2s}
+  .fb-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+  .fb-ph:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px rgba(120,62,18,.75)}
+  .fb-ph:hover img{transform:scale(1.06)}
+  .fb-ph:focus-visible{outline:3px solid #1877f2;outline-offset:3px}
+  .fb-ph-cap{position:absolute;left:0;right:0;bottom:0;padding:16px 10px 8px;text-align:left;
+    background:linear-gradient(180deg,rgba(12,7,3,0),rgba(12,7,3,.82));color:#fff;opacity:0;transition:opacity .22s}
+  .fb-ph:hover .fb-ph-cap,.fb-ph:focus-visible .fb-ph-cap{opacity:1}
+  .fb-ph-cap b{display:block;font-size:.76rem;line-height:1.25}
+  .fb-ph-cap i{display:block;font-size:.68rem;font-style:normal;color:rgba(255,255,255,.82);line-height:1.3}
+  .fb-ph::after{content:"";position:absolute;top:8px;right:8px;width:20px;height:20px;border-radius:50%;
+    background:rgba(24,119,242,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.77l-.44 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94Z'/%3E%3C/svg%3E") center/12px no-repeat;
+    box-shadow:0 4px 10px -4px rgba(0,0,0,.5)}
+  .fb-lb{position:fixed;inset:0;z-index:200;display:none;place-items:center;background:rgba(10,6,3,.86);
+    padding:24px;backdrop-filter:blur(3px)}
+  .fb-lb.open{display:grid}
+  .fb-lb figure{margin:0;max-width:min(960px,94vw);text-align:center}
+  .fb-lb img{max-width:100%;max-height:76vh;border-radius:16px;box-shadow:0 30px 70px -30px rgba(0,0,0,.9)}
+  .fb-lb figcaption{color:#fff;font-weight:800;margin-top:12px;font-size:.95rem}
+  .fb-lb figcaption span{display:block;font-weight:600;font-size:.82rem;color:rgba(255,255,255,.72)}
+  .fb-lb button{position:absolute;border:0;cursor:pointer;color:#fff;background:rgba(255,255,255,.16);
+    border-radius:999px;display:grid;place-items:center;transition:background .18s}
+  .fb-lb button:hover{background:rgba(255,255,255,.3)}
+  .fb-lb-x{top:18px;right:18px;width:42px;height:42px;font-size:1.3rem;line-height:1}
+  .fb-lb-nav{top:50%;transform:translateY(-50%);width:46px;height:46px;font-size:1.5rem}
+  .fb-lb-prev{left:14px}.fb-lb-next{right:14px}
+  @media (max-width:900px){
+    .fb-photos{grid-template-columns:repeat(2,1fr);gap:12px}
+  }
+  @media (max-width:520px){
+    .fb-photos{grid-template-columns:repeat(2,1fr);gap:10px}
+    .fb-lb-nav{display:none}
+  }
+
+  .sos-mini{
+    display:flex;gap:13px;align-items:flex-start;background:#fff;border:1px solid rgba(24,16,8,.09);
+    border-radius:16px;padding:16px 17px;box-shadow:0 12px 28px -24px rgba(120,62,18,.6)
+  }
+  .sos-mini .ico{width:38px;height:38px;border-radius:11px;flex:0 0 auto;display:grid;place-items:center;background:#eef4ff;border:1px solid rgba(24,119,242,.28)}
+  .sos-mini b{display:block;font-size:.9rem;color:#1c1712;margin-bottom:2px}
+  .sos-mini span{font-size:.81rem;color:#6b625a;line-height:1.5;display:block}
+  @media (max-width:900px){ .sos-wrap{grid-template-columns:1fr} }
+
+  /* ---------- ULASAN ---------- */
+  .rev-top{display:grid;grid-template-columns:300px 1fr;gap:26px;align-items:start;margin-bottom:26px}
+  .rev-score{
+    background:linear-gradient(165deg,#fff6ec,#ffffff);border:1px solid var(--line);border-radius:20px;
+    padding:24px;text-align:center;box-shadow:var(--shadow)
+  }
+  .rev-score .big{font-size:3.2rem;font-weight:900;line-height:1;letter-spacing:-.04em;color:#1c1712}
+  .rev-score .big span{font-size:1.1rem;color:var(--muted);font-weight:700}
+  .rev-score .stars{font-size:1.15rem;margin:8px 0 4px;letter-spacing:3px}
+  .rev-score small{display:block;color:var(--muted);font-size:.8rem;margin-bottom:16px}
+  .rev-bars{display:grid;gap:7px;text-align:left;margin-bottom:18px}
+  .rev-bars .rowb{display:flex;align-items:center;gap:9px;font-size:.74rem;color:#7a726a}
+  .rev-bars .bar{flex:1;height:6px;border-radius:99px;background:rgba(24,16,8,.09);overflow:hidden}
+  .rev-bars .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#f26522,#e08a00)}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .rev-card{
+    background:linear-gradient(165deg,#ffffff,#ffffff);border:1px solid var(--line);border-radius:18px;
+    padding:20px;display:flex;flex-direction:column;gap:12px;transition:transform .22s,border-color .22s
+  }
+  .rev-card:hover{transform:translateY(-3px);border-color:rgba(242,101,34,.28)}
+  .rev-head{display:flex;gap:11px;align-items:center}
+  .rev-av{
+    width:42px;height:42px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+    font-weight:900;font-size:.95rem;color:#3d1a06;background:linear-gradient(135deg,#ea580c,#e08a00)
+  }
+  .rev-head b{display:block;font-size:.9rem;color:#1c1712;line-height:1.3}
+  .rev-head small{display:block;font-size:.7rem;color:#857b72}
+  .rev-stars{color:var(--acc-2);font-size:.86rem;letter-spacing:2px}
+  .rev-stars small{color:#857b72;letter-spacing:0;font-size:.72rem;margin-left:7px;font-weight:700}
+  .rev-quote{margin:0;font-size:.89rem;color:#3f3a35;line-height:1.62;flex:1}
+  .rev-quote::before{content:"“";color:rgba(242,101,34,.45);font-size:1.5rem;line-height:0;vertical-align:-.28em;margin-right:2px}
+  .rev-quote::after{content:"”";color:rgba(242,101,34,.45);font-size:1.5rem;line-height:0;vertical-align:-.28em;margin-left:2px}
+  .rev-owner{
+    background:rgba(242,101,34,.08);border-left:2px solid rgba(242,101,34,.42);border-radius:0 10px 10px 0;
+    padding:10px 12px;font-size:.79rem;color:#5b544c
+  }
+  .rev-owner b{color:#e08a00;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:3px}
+  .rev-cta{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:24px}
+  @media (max-width:1000px){ .rev-top{grid-template-columns:1fr} .rev-grid{grid-template-columns:1fr 1fr} }
+  @media (max-width:680px){ .rev-grid{grid-template-columns:1fr} }
+
+  /* ---------- FOTO LOKASI ---------- */
+  .fotogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .fotogrid.big{grid-template-columns:repeat(3,1fr)}
+  .foto{position:relative;margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#ffffff;aspect-ratio:4/3}
+  .foto img{width:100%;height:100%;object-fit:cover;transition:transform .5s;display:block}
+  .foto:hover img{transform:scale(1.06)}
+  .foto figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:30px 12px 10px;font-size:.76rem;font-weight:700;
+    background:linear-gradient(0deg,rgba(6,9,13,.95),transparent);color:#fff
+  }
+  .foto .ph{
+    position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:9px;text-align:center;padding:16px;
+    background:repeating-linear-gradient(45deg,rgba(255,255,255,.022) 0 10px,transparent 10px 20px),#fff6ec;
+  }
+  .foto .ph svg{opacity:.45}
+  .foto .ph b{font-size:.76rem;color:#93a0b0;font-weight:700;letter-spacing:.02em}
+  .foto .ph small{font-size:.66rem;color:#9a9089;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+  .foto .badge-slot{
+    position:absolute;top:10px;left:10px;font-size:.6rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;
+    padding:4px 8px;border-radius:6px;background:rgba(255,106,19,.18);border:1px solid rgba(242,101,34,.34);color:#e08a00
+  }
+  .foto-note{
+    margin-top:18px;display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap;justify-content:space-between;
+    background:#ffffff;border:1px solid var(--line);border-radius:14px;padding:16px 18px
+  }
+  .foto-note p{margin:0;font-size:.85rem;color:var(--muted);max-width:62ch}
+  @media (max-width:1000px){ .fotogrid,.fotogrid.big{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:680px){ .fotogrid,.fotogrid.big{grid-template-columns:1fr} }
+
+  /* ---------- BOOKING ---------- */
+  .book{background:radial-gradient(900px 420px at 15% -10%,rgba(242,101,34,.13),transparent 70%),#fff4e8;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .book-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:start}
+  .form{background:#fffaf4;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:.78rem;font-weight:700;letter-spacing:.04em;color:#6b635a;margin-bottom:6px;text-transform:uppercase}
+  .field input,.field select,.field textarea{width:100%;padding:12px 14px;border-radius:11px;background:#fffdfb;color:#fff6ec;border:1px solid rgba(24,16,8,.16);font-family:inherit;font-size:.92rem;outline:none;transition:.18s}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(242,101,34,.13)}
+  .field textarea{resize:vertical;min-height:84px}
+  .form .btn{width:100%;margin-top:6px}
+  .form-note{font-size:.75rem;color:#857b72;margin:12px 0 0;text-align:center}
+  .contact-list{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+  .contact-list li{display:flex;gap:13px;align-items:flex-start;font-size:.9rem;color:#57514a}
+  .contact-list b{color:#1c1712;display:block;font-size:.86rem;letter-spacing:.02em}
+  .contact-list a{color:var(--acc-2);font-weight:700}
+  .hours{width:100%;border-collapse:collapse;margin-top:22px;font-size:.85rem;min-width:0}
+  .hours td{padding:7px 0;border-bottom:1px dashed rgba(24,16,8,.10);color:#57514a}
+  .hours td:first-child{padding-right:16px}
+  .hours td:last-child{text-align:right;color:#1c1712;font-weight:800}
+  .hours tr:last-child td{border-bottom:none}
+
+  /* ---------- MAP ---------- */
+  .map-sec{padding-bottom:0}
+  .map-box{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#ffffff}
+  .smap{display:block;width:100%;height:430px}
+  .map-box iframe{width:100%;height:420px;border:0;display:block;filter:grayscale(.2) contrast(1.05)}
+  .map-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:14px 18px;background:#ffffff;border-top:1px solid var(--line)}
+  .map-bar .lbl{font-size:.78rem;color:#857b72;display:flex;align-items:center;gap:7px}
+  .map-bar .acts{display:flex;gap:8px;flex-wrap:wrap}
+  .map-bar .btn{padding:10px 16px;font-size:.82rem}
+  details.gmap{border-top:1px solid var(--line);background:#fffaf4}
+  details.gmap summary{cursor:pointer;list-style:none;padding:14px 18px;font-size:.83rem;font-weight:700;color:#6b635a;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  details.gmap summary::-webkit-details-marker{display:none}
+  details.gmap summary::after{content:"+";color:var(--acc);font-size:1.2rem;font-weight:400;line-height:1}
+  details.gmap[open] summary::after{transform:rotate(45deg)}
+  details.gmap summary:hover{color:#c2410c}
+  .map-card{
+    position:absolute;left:20px;bottom:20px;max-width:330px;background:rgba(255,255,255,.97);
+    backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:16px;padding:18px;
+    box-shadow:var(--shadow);font-size:.85rem;color:#57514a
+  }
+  .map-card b{color:#1c1712;display:block;margin-bottom:4px;font-size:.92rem}
+
+  /* ---------- FAQ ---------- */
+  details.faq{background:#ffffff;border:1px solid var(--line);border-radius:14px;padding:0;margin-bottom:11px;overflow:hidden}
+  details.faq summary{
+    cursor:pointer;padding:17px 20px;font-weight:700;font-size:.94rem;list-style:none;
+    display:flex;justify-content:space-between;gap:16px;align-items:center;color:#000000}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";font-size:1.35rem;color:var(--acc);font-weight:400;line-height:1;transition:.2s}
+  details.faq[open] summary::after{transform:rotate(45deg)}
+  details.faq p{margin:0;padding:0 20px 18px;color:#111111;font-size:.88rem}
+
+  /* ---------- CTA BAND ---------- */
+  .band{background:linear-gradient(120deg,#e08a00,#ea580c 40%,#f26522);color:#fff6ec;text-align:center;padding:66px 0;position:relative;overflow:hidden}
+  .band h2{color:#3d1a06;max-width:820px;margin:0 auto 10px}
+  .band p{color:rgba(22,8,0,.78);max-width:600px;margin:0 auto 26px;font-weight:600}
+  .band .btn{background:#2b1204;color:#fff;box-shadow:0 18px 40px -16px rgba(120,62,18,.15)}
+  .band .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:linear-gradient(180deg,#26190f,#1a1109);border-top:4px solid #f26522;padding:56px 0 0;color:#f2e8dd}
+  .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:36px}
+  footer h4{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#ffb877;margin-bottom:16px}
+  footer p,footer li{font-size:.86rem;color:#cbbaa9}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+  footer a:hover{color:#ffb877}
+  footer ul a{color:#d9cbbb;font-weight:600}
+  footer ul a:hover{color:#ffb877}
+  footer .btn-wa{color:#fff}
+  .f-bottom{margin-top:44px;border-top:1px solid rgba(255,255,255,.14);padding:20px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.78rem;color:#a89684}
+
+  /* ---------- FLOATING WHATSAPP BUBBLE ---------- */
+  .fab-row{display:flex;align-items:center;gap:10px}
+  .fab-label{font-size:.74rem;font-weight:800;letter-spacing:.02em;background:#fff;color:#5b544c;border:1px solid rgba(242,101,34,.4);padding:7px 12px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(8px);box-shadow:0 10px 24px -14px rgba(120,62,18,.5)}
+  .fab-derek{
+    position:relative;width:56px;height:56px;border-radius:50%;border:none;cursor:pointer;
+    background:linear-gradient(135deg,#f26522,#ea580c);display:grid;place-items:center;
+    box-shadow:0 16px 34px -14px rgba(255,106,19,.95);transition:transform .18s;
+  }
+  .fab-derek:hover{transform:translateY(-2px)}
+  .fab-derek::after{
+    content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(242,101,34,.5);
+    animation:ring 2.8s infinite;
+  }
+  @keyframes ring{0%{transform:scale(1);opacity:.85}70%{transform:scale(1.45);opacity:0}100%{opacity:0}}
+  .fab-derek .ic-close{position:absolute;opacity:0;transform:rotate(-90deg) scale(.6);transition:.2s}
+  .fab-derek.open .ic-truck{opacity:0;transform:rotate(90deg) scale(.6)}
+  .fab-derek.open .ic-close{opacity:1;transform:rotate(0) scale(1)}
+  .fab-derek .ic-truck{position:absolute;transition:.2s}
+  .wa-panel--derek .wa-head{background:linear-gradient(135deg,#c2410c,#f26522)}
+  .wa-panel--derek .wa-head b{color:#fff}
+  .wa-panel--derek .wa-head small{color:rgba(255,255,255,.85)}
+  .wa-panel--derek .bubble{background:#fff3ea;border:1px solid rgba(242,101,34,.3);border-left:3px solid #f26522;border-radius:4px 14px 14px 14px;padding:12px 14px;font-size:.85rem;color:#7c2d12;margin-bottom:10px}
+  .derek-num{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 0;background:#fff3ea;border:1px solid rgba(242,101,34,.35);border-radius:12px;padding:11px 13px;font-size:.98rem;font-weight:900;color:#5b544c;letter-spacing:.04em}
+  .derek-num small{display:block;font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ea580c}
+  .wa-panel--derek .wa-btn-main{background:linear-gradient(135deg,#f26522,#e8530f);color:#fff}
+  .wa-panel{
+    position:absolute;right:0;bottom:calc(100% + 12px);
+    width:min(330px,calc(100vw - 32px));
+    max-height:min(68vh,540px);overflow-y:auto;overscroll-behavior:contain;
+    background:#fff;border:1px solid rgba(24,16,8,.12);border-radius:18px;
+    box-shadow:0 30px 70px -20px rgba(90,50,15,.45);
+    transform-origin:bottom right;transform:scale(.9) translateY(10px);
+    opacity:0;pointer-events:none;visibility:hidden;
+    transition:transform .22s cubic-bezier(.2,.9,.3,1.2),opacity .18s,visibility .18s;
+  }
+  .wa-stack{position:fixed;right:20px;bottom:20px;z-index:95;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+  .wa-panel .wa-body{padding:14px;background:#fff}
+  .wa-panel.open{transform:scale(1) translateY(0);opacity:1;pointer-events:auto;visibility:visible}
+  .wa-head{display:flex;gap:11px;align-items:center;padding:14px 16px;background:linear-gradient(135deg,#5b544c,#25d366)}
+  .wa-head .av{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;flex:0 0 auto}
+  .wa-head b{display:block;color:#064e2b;font-size:.92rem;line-height:1.2}
+  .wa-head small{color:rgba(4,34,15,.72);font-size:.74rem;font-weight:700}
+  .wa-body{padding:14px;background:#fffaf4}
+  .bubble{background:#eafaf0;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.85rem;color:#3f3a35;margin-bottom:10px}
+  .bubble small{display:block;color:#857b72;font-size:.68rem;margin-top:6px}
+  .wa-quick{display:grid;gap:8px;margin-top:4px}
+  .wa-quick a{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#f0fdf4;border:1px solid rgba(18,179,86,.35);color:#0b6b3a;padding:10px 13px;border-radius:11px;font-size:.82rem;font-weight:800;transition:.18s}
+  .wa-quick a:hover{background:rgba(37,211,102,.22);transform:translateX(2px)}
+  .wa-btn-main{
+    display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin-top:12px;
+    background:var(--green);color:#064e2b;font-weight:900;font-size:.9rem;padding:13px;border-radius:12px
+  }
+  .wa-fab{
+    position:relative;width:60px;height:60px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--green);display:grid;place-items:center;box-shadow:0 18px 40px -12px rgba(18,179,86,.5);
+    animation:pulse 2.6s infinite;
+  }
+  .wa-fab svg{position:absolute;transition:.2s}
+  .wa-fab .ic-close{opacity:0;transform:rotate(-90deg) scale(.6)}
+  .wa-fab.open .ic-wa{opacity:0;transform:rotate(90deg) scale(.6)}
+  .wa-fab.open .ic-close{opacity:1;transform:rotate(0) scale(1)}
+  @keyframes pulse{0%,100%{box-shadow:0 18px 40px -12px rgba(18,179,86,.5),0 0 0 0 rgba(18,179,86,.4)}50%{box-shadow:0 18px 40px -12px rgba(18,179,86,.5),0 0 0 14px rgba(37,211,102,0)}}
+  .wa-badge{
+    position:absolute;top:-6px;right:-6px;background:#dc2626;color:#fff;font-size:.66rem;font-weight:900;
+    min-width:19px;height:19px;border-radius:999px;display:grid;place-items:center;border:2px solid var(--ink)
+  }
+
+  /* ---------- REVEAL ---------- */
+  .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.3,1)}
+  .rv.in{opacity:1;transform:none}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:1100px){
+    .menu{display:none}
+    .burger{display:grid;place-items:center}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .strip .grid{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr;gap:32px}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .book-grid{grid-template-columns:1fr;gap:32px}
+    .f-grid{grid-template-columns:1fr 1fr}
+    .gal{grid-template-columns:1fr 1fr}
+    .gal figure:first-child{grid-column:1/-1}
+    .gal figure:first-child img{aspect-ratio:16/9}
+    .map-card{position:static;max-width:none;left:auto;bottom:auto;border-radius:0;border:none;border-top:1px solid var(--line)}
+  }
+  @media (max-width:680px){
+    section{padding:62px 0}
+    .wa-stack{right:12px;bottom:12px;gap:9px}
+    .hero{min-height:auto}
+    .hero .wrap{padding-top:54px;padding-bottom:62px}
+    .hero-cta .btn{flex:1 1 100%}
+    .cards{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .row{grid-template-columns:1fr}
+    .f-grid{grid-template-columns:1fr}
+    .gal{grid-template-columns:1fr}
+    .topbar .wrap{gap:8px;font-size:.73rem}
+    .strip .cell{padding:18px 16px}
+    .wa-stack{right:14px;bottom:14px;gap:10px}
+    .fab-label{display:none}
+    .fab-derek{width:52px;height:52px}
+    .wa-fab{width:56px;height:56px}
+    .form{padding:20px}
+    .band{padding:48px 0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .rv{opacity:1;transform:none}
+  }
+  footer .brand .bn{color:#fff}
+  footer .brand .bs{color:#cbbaa9}
+
+  /* ---------- SENTUHAN CERAH ---------- */
+  .eyebrow{color:#c2410c;background:#fff1e2;border:1px solid rgba(242,101,34,.22);
+    padding:6px 12px;border-radius:999px;margin-bottom:16px;letter-spacing:.14em}
+  .eyebrow::before{background:#f26522;width:18px}
+  .btn-acc{background:linear-gradient(135deg,#ff8a3d,#f26522 60%,#e8530f);color:#fff;
+    box-shadow:0 14px 28px -14px rgba(232,83,15,.75)}
+  .btn-acc:hover{box-shadow:0 18px 34px -12px rgba(232,83,15,.85);transform:translateY(-2px)}
+  .btn-wa{background:linear-gradient(135deg,#12b356,#25d366);color:#fff;
+    box-shadow:0 14px 28px -14px rgba(18,179,86,.7)}
+  .btn-wa:hover{transform:translateY(-2px);box-shadow:0 18px 34px -12px rgba(18,179,86,.8)}
+  .card:hover .ico{background:#fff1e2}
+  .ico{transition:background .25s}
+  .card h3{color:#1c1712}
+  .step{transition:transform .25s,border-color .25s,box-shadow .25s}
+  .step:hover{transform:translateY(-3px);border-color:rgba(242,101,34,.35);box-shadow:0 20px 40px -26px rgba(200,90,20,.5)}
+  .strip .cell{transition:background .25s}
+  .strip .cell:hover{background:#fff8f0}
+  .price-wrap tbody tr:hover td{background:#fff5ec}
+  details.faq[open]{border-color:rgba(242,101,34,.32);background:#fffaf4}
+  .rev-score{background:linear-gradient(165deg,#fff1e2,#ffffff 65%)}
+  ::selection{background:#ffd9b3;color:#3d1a06}
+  .hero h1{text-shadow:0 2px 20px rgba(255,255,255,.65)}
+
+  /* ---------- NAV RESPONSIF ---------- */
+  .brand{min-width:0}
+  @media (max-width:1080px){
+    .brand .bs{font-size:.66rem}
+    .brand .bn{font-size:1.12rem}
+  }
+  @media (max-width:680px){
+    .hero h1{font-size:clamp(1.8rem,7.4vw,2.5rem);line-height:1.16}
+    .hero h1 .hbr{display:none}
+    .nav .wrap{height:64px;gap:8px}
+    .brand .logoimg{width:38px;height:38px}
+    .brand .bn{font-size:.92rem;letter-spacing:.02em}
+    .nav .btn-acc{padding:11px 14px;font-size:.82rem;gap:7px}
+    .wa-lbl{display:none}
+    .nav .btn-acc::after{content:"WA";font-weight:900;font-size:.8rem;letter-spacing:.06em}
+    .topbar .wrap{justify-content:center;gap:6px 14px;font-size:.72rem;padding:7px 0}
+    .topbar span:nth-child(2){display:none}
+  }
+
+  /* ---------- WA PANEL: aman di semua layar ---------- */
+  .wa-panel.open{transform:scale(1) translateY(0);opacity:1;pointer-events:auto;visibility:visible}
+  .wa-panel::-webkit-scrollbar{width:6px}
+  .wa-panel::-webkit-scrollbar-thumb{background:rgba(24,16,8,.18);border-radius:99px}
+  @media (max-width:480px){
+    .wa-panel{width:calc(100vw - 24px);max-height:min(66vh,470px)}
+    .wa-stack{right:12px;bottom:12px}
+  }
+  @media (max-height:560px){
+    .wa-panel{max-height:calc(100dvh - 130px)}
+  }
+
+  /* ---------- WA: judul tidak tertutup topbar ---------- */
+  header.nav{z-index:70}
+  .wa-stack{z-index:100}
+  @media (max-width:680px){
+    .wa-panel::before{
+      content:"";display:block;height:0;
+    }
+    .wa-panel{scroll-padding-top:8px}
+  }
+
+  /* ---------- FAQ: teks hitam ---------- */
+  #faq details.faq summary{color:#000000;font-weight:800}
+  #faq details.faq p{color:#111111}
+  #faq details.faq p b{color:#000000}
+  #faq details.faq p a{color:#c2410c;font-weight:800}
+  #faq details.faq summary::-webkit-details-marker{color:#000}
+
+  /* ---------- FORM: teks select/date jelas ---------- */
+  .field select,.field input[type="date"],.field select option{color:#1c1712;font-weight:600}
+  .field select{appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236b625a' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='m6 9 6 6 6-6'/></svg>");background-repeat:no-repeat;background-position:right 13px center;padding-right:36px}
+  .field select:invalid,.field input::placeholder,.field textarea::placeholder{color:#a9a09a}
+
+  /* ---------- nomor disembunyikan: hanya gelembung WA ---------- */
+  .sup-role{
+    display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:800;color:#0b6b3a;
+    background:#eafaf0;border:1px solid rgba(18,179,86,.35);border-radius:999px;padding:5px 11px
+  }
+
+  /* ================= RESPONSIF LINTAS PERANGKAT ================= */
+  /* Dasar: iOS/Android/tablet — aman notch, tinggi viewport dinamis, tanpa zoom liar */
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{-webkit-tap-highlight-color:rgba(242,101,34,.18)}
+  .wrap{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+  .topbar .wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+  /* iOS: input <16px memicu auto-zoom saat difokuskan */
+  input,select,textarea{font-size:16px;min-height:48px}
+  textarea{min-height:110px}
+  input[type=date]{min-width:0}
+  /* Target sentuh nyaman */
+  .menu a,.fab-derek,.wa-fab,.burger,.mobmenu a{min-height:44px}
+  a,button{-webkit-touch-callout:none}
+  /* Gambar tidak meluber */
+  img,svg,video{max-width:100%}
+  /* Sticky nav di iOS Safari (pakai dvh agar tak tertutup toolbar) */
+  .nav{position:sticky;top:0;top:env(safe-area-inset-top)}
+  /* Gelembung WA/Derek aman dari home-bar iPhone */
+  .wa-stack{bottom:calc(20px + env(safe-area-inset-bottom));right:calc(20px + env(safe-area-inset-right))}
+  /* Scroll halus antar-section, offset untuk nav sticky */
+  html{scroll-behavior:smooth}
+  section[id]{scroll-margin-top:78px}
+  #hero,#layanan{scroll-margin-top:0}
+
+
+  /* ---------- MENU MOBILE (elemen #mobmenu yang sudah ada) ---------- */
+  .mobmenu{
+    display:none;position:absolute;left:0;right:0;top:100%;z-index:69;
+    background:linear-gradient(180deg,#ffffff,#fff8f1);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    box-shadow:0 30px 50px -30px rgba(60,30,10,.45);
+    padding:6px max(12px,env(safe-area-inset-left)) 10px;
+    max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch
+  }
+  .mobmenu.open{display:block;animation:mobIn .22s ease both}
+  @keyframes mobIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+  .mobmenu a{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    padding:12px 12px;border-bottom:1px solid rgba(24,16,8,.07);
+    font-weight:700;font-size:.94rem;color:#2a241d;border-radius:10px;min-height:46px
+  }
+  .mobmenu a:last-child{border-bottom:none}
+  .mobmenu a:active{background:rgba(242,101,34,.10)}
+  .mobmenu a::after{content:"›";font-size:1.1rem;color:#c9bdb0;font-weight:800;line-height:1}
+  @media (min-width:1001px){ .mobmenu,.mobmenu.open{display:none!important} }
+
+  /* ---------- BRAND / LOGO (nama lengkap, lebih besar) ---------- */
+  .nav .wrap{height:86px}
+  .nav .brand{gap:13px;flex:0 0 auto}
+  .nav .menu{gap:0}
+  .nav .menu a{font-size:.83rem;padding:8px 9px}
+  @media (max-width:1240px){
+    .nav .wrap{height:80px}
+    .brand .logoimg{width:50px;height:50px}
+    .brand .bn{font-size:1.16rem}
+    .brand .bs{font-size:.64rem}
+    .menu a{font-size:.79rem;padding:8px 7px}
+  }
+  @media (max-width:1080px){
+    .nav .wrap{height:74px}
+    .brand .logoimg{width:46px;height:46px}
+    .brand .bn{font-size:1.05rem}
+    .brand .bs{font-size:.6rem}
+  }
+  @media (max-width:680px){
+    .nav .wrap{height:64px;gap:10px}
+    .brand{gap:10px;min-width:0;flex:1 1 auto}
+    .brand .logoimg{width:40px;height:40px}
+    .brand .bn{font-size:.86rem;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .brand .bs{font-size:.56rem;letter-spacing:.02em;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  }
+  @media (max-width:420px){
+    .brand .logoimg{width:36px;height:36px}
+    .brand .bn{font-size:.79rem}
+    .brand .bs{display:none}
+  }
+
+  /* ---------- TABLET (≤1024px) ---------- */
+  @media (max-width:1024px){
+    :root{--max:100%}
+    .wrap{padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right))}
+    .hero{min-height:auto}
+    .hero .wrap{padding-top:64px;padding-bottom:70px}
+    .hero h1{font-size:clamp(2rem,5.4vw,2.9rem)}
+    .cards{grid-template-columns:repeat(2,1fr);gap:16px}
+    .steps{grid-template-columns:repeat(2,1fr);gap:16px}
+    .split{gap:36px}
+    .book-grid{gap:36px}
+    .rev-top{gap:28px}
+  }
+
+  /* ---------- TABLET PORTRAIT / HP BESAR (≤900px) ---------- */
+  @media (max-width:900px){
+    .hero .wrap{padding-top:52px;padding-bottom:58px}
+    .hero h1{font-size:clamp(1.85rem,6.2vw,2.5rem)}
+    .strip .grid{grid-template-columns:repeat(2,1fr)}
+    .fotogrid,.fotogrid.big{grid-template-columns:repeat(2,1fr);gap:12px}
+    .fb-photos{grid-template-columns:repeat(3,1fr)}
+    .price-wrap{-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+    .topbar .wrap{font-size:.76rem}
+  }
+
+  /* ---------- HP (≤680px) ---------- */
+  @media (max-width:680px){
+    .wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+    section{padding:52px 0}
+    .hero .wrap{padding-top:40px;padding-bottom:48px}
+    .hero h1{font-size:clamp(1.62rem,7.6vw,2.16rem);line-height:1.18}
+    h2{font-size:clamp(1.32rem,5.6vw,1.75rem);line-height:1.22}
+    .lead{font-size:.95rem}
+    /* Navigasi */
+    .nav .wrap{height:60px;gap:8px;padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
+    .brand .logoimg{width:36px;height:36px}
+    .brand .bn{font-size:.9rem}
+    .topbar .wrap{font-size:.7rem;padding:6px 0;justify-content:center;text-align:center}
+    /* Tombol full-width & nyaman disentuh */
+    .btn{font-size:.9rem;padding:13px 18px;min-height:48px}
+    .hero-cta{display:grid;gap:10px}
+    .hero-cta .btn{width:100%}
+    /* Kartu & grid jadi 1 kolom */
+    .cards,.steps,.f-grid,.row,.gal,.fotogrid,.fotogrid.big{grid-template-columns:1fr}
+    .gal figure:first-child{grid-column:auto}
+    .gal figure:first-child img,.gal img{aspect-ratio:4/3}
+    .strip .grid{grid-template-columns:1fr}
+    .strip .cell{padding:16px 14px}
+    .split,.book-grid{gap:26px}
+    /* Badge hero bisa digeser horizontal, bukan terpotong */
+    .hero-badges,.tags{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding-bottom:6px;
+      -webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .hero-badges::-webkit-scrollbar,.tags::-webkit-scrollbar{display:none}
+    .hero-badges>*,.tags>*{flex:0 0 auto}
+    /* Panel info badge & panel WA/Derek jadi sheet bawah */
+    .info-card{max-height:86dvh;width:calc(100vw - 24px)}
+    .wa-stack{bottom:calc(14px + env(safe-area-inset-bottom));right:calc(14px + env(safe-area-inset-right));gap:9px}
+    .wa-panel{width:min(330px,calc(100vw - 28px));max-height:min(70dvh,520px)}
+    .fab-derek{width:50px;height:50px}
+    .wa-fab{width:54px;height:54px}
+    /* Form & tabel */
+    .form{padding:18px}
+    .field label{font-size:.82rem}
+    .price-wrap{border:none;border-radius:0;overflow:visible;background:transparent}
+    /* Tabel harga → kartu bertumpuk */
+    .ptable{min-width:0!important;border-collapse:separate;border-spacing:0 10px;font-size:.9rem}
+    .ptable thead{display:none}
+    .ptable tbody,.ptable tr,.ptable td{display:block;width:100%}
+    .ptable tr{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;
+      box-shadow:0 10px 24px -22px rgba(120,62,18,.7)}
+    .ptable td{border:none!important;padding:3px 0!important;text-align:left!important}
+    .ptable td:first-child{font-weight:800;color:#1c1712;font-size:.95rem}
+    .ptable td:nth-child(2){color:#6b625a;font-size:.82rem}
+    .ptable td:last-child{color:#c2410c;font-weight:900;font-size:.95rem;margin-top:4px}
+    .ptable td[colspan]{text-align:left!important}
+    /* Peta */
+    .map-card{position:static;max-width:none;border-radius:14px;margin-top:12px}
+    .peta-wrap iframe,.mapwrap iframe{height:320px}
+    /* Footer */
+    footer .wrap{gap:26px}
+    /* Sosial */
+    .sos-card{padding:22px}
+    .sos-actions{flex-direction:column;align-items:stretch}
+    .sos-btn{justify-content:center;width:100%}
+    .fb-gal-head h3{font-size:.94rem}
+  }
+
+  /* ---------- HP KECIL (≤420px) ---------- */
+  @media (max-width:420px){
+    .wrap{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
+    .hero h1{font-size:clamp(1.5rem,7.8vw,1.95rem)}
+    h2{font-size:clamp(1.24rem,6vw,1.55rem)}
+    .sup-bar{width:100%;justify-content:space-between;gap:6px;padding:8px 10px}
+    .sup-bar .sup-role{font-size:.72rem}
+    .fb-photos{grid-template-columns:1fr 1fr;gap:9px}
+    .fb-lb-nav{display:none}
+    .fab-label{display:none}
+    .wa-panel{width:calc(100vw - 20px)}
+  }
+
+  /* ---------- HP LANDSCAPE (tinggi pendek) ---------- */
+  @media (max-height:520px) and (orientation:landscape){
+    .hero{min-height:auto}
+    .hero .wrap{padding-top:32px;padding-bottom:36px}
+    .hero h1{font-size:clamp(1.4rem,4.2vw,2rem)}
+    .wa-panel{max-height:calc(100dvh - 96px)}
+    .info-card{max-height:94dvh}
+    section{padding:42px 0}
+  }
+
+  /* ---------- LAYAR SANGAT LEBAR (≥1600px) ---------- */
+  @media (min-width:1600px){
+    :root{--max:1240px}
+    .hero h1{font-size:clamp(2.6rem,3.6vw,3.5rem)}
+    .cards{gap:22px}
+  }
+
+  /* ---------- PERANGKAT SENTUH: hilangkan efek hover lengket ---------- */
+  @media (hover:none){
+    .gal figure:hover img,.fb-ph:hover img{transform:none}
+    .btn:hover,.sos-btn:hover,.fab-derek:hover{transform:none}
+    a:hover,.card:hover{transform:none!important}
+    .fb-ph-cap{opacity:0}
+    .fb-ph:active .fb-ph-cap{opacity:1}
+  }
+
+
+  /* ---- Perbaikan responsif lanjutan ---- */
+  .field input,.field select,.field textarea,.form input,.form select,.form textarea{font-size:16px}
+  @media (max-width:680px){
+    .info-card{max-width:calc(100vw - 24px);width:auto}
+    .tmore{font-size:.68rem;padding:4px 8px}
+    .sup-lbl{font-size:.64rem}
+    .wa-badge{font-size:.7rem;min-width:21px;height:21px}
+    .fb-ph-cap i{font-size:.72rem}
+    .fb-ph-cap b{font-size:.78rem}
+  }
+
+  /* --- Perbaikan akhir responsif --- */
+  .price-wrap{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+  .sos-card{overflow:hidden}
+  .info-overlay{max-width:100vw;overflow:hidden}
+  .wa-stack,.fab-row{max-width:100vw}
+  @media (max-width:680px){
+    .price-wrap{overflow:visible;background:transparent;border:none;border-radius:0}
+    .ptable{min-width:0!important;width:100%!important;border-collapse:separate;border-spacing:0 10px;font-size:.9rem}
+    .ptable thead{display:none}
+    .ptable tbody,.ptable tr,.ptable td{display:block;width:100%}
+    .ptable tr{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;
+      box-shadow:0 10px 24px -22px rgba(120,62,18,.7)}
+    .ptable td{border:none!important;padding:3px 0!important;text-align:left!important;display:block!important}
+    .ptable td:first-child{font-weight:800;color:#1c1712;font-size:.95rem}
+    .ptable td:last-child{color:#c2410c;font-weight:900;font-size:.95rem;margin-top:4px}
+    .sos-card{padding:20px}
+    .sos-card .lead{font-size:.88rem}
+  }
+  /* Brand di HP sempit: nama boleh mengecil agar muat satu baris */
+  @media (max-width:380px){
+    .nav .wrap{gap:8px}
+    .brand{gap:8px}
+    .brand .logoimg{width:34px;height:34px}
+    .brand .bn{font-size:.74rem;letter-spacing:-.02em}
+    .brand .bs{display:none}
+    .nav .btn-acc{padding:10px 12px;font-size:.76rem}
+    .burger{width:40px;height:40px}
+  }
+  .brand .bn,.brand .bs{max-width:100%}
+  /* HP sangat kecil (≤340px, mis. iPhone SE lama / Galaxy Fold tertutup) */
+  footer .brand .logoimg,footer .brand .logoimg.sm{width:54px;height:54px}
+  footer .brand .bn{font-size:1.16rem}
+  footer .brand .bs{font-size:.68rem;margin-top:3px}
+  @media (max-width:680px){
+    footer .brand .logoimg,footer .brand .logoimg.sm{width:44px;height:44px}
+    footer .brand .bn{font-size:.95rem}
+    footer .brand .bs{font-size:.6rem}
+  }
+  @media (max-width:340px){
+    .nav .wrap{gap:6px}
+    .brand{gap:7px}
+    .brand .logoimg{width:30px;height:30px}
+    .brand .bn{font-size:.68rem}
+    .nav .btn-acc{padding:9px 10px;min-height:42px}
+    .nav .btn-acc svg{width:16px;height:16px}
+    .burger{width:36px;height:36px}
+    .topbar .wrap{font-size:.66rem}
+  }
+
+  /* ---------- Cetak ---------- */
+  @media print{
+    .wa-stack,.mobmenu,.nav,.topbar,.fab-row{display:none!important}
+    section{padding:16px 0;break-inside:avoid}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "SANS Auto Four Wheel Drive",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Cempaka Raya Gang Goib, RT.015/RW.02, Balong, Wonorejo",
+    "addressLocality": "Gondangrejo",
+    "addressRegion": "Karanganyar, Jawa Tengah",
+    "postalCode": "57188",
+    "addressCountry": "ID"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -7.5305732, "longitude": 110.8365935 },
+  "employee": {
+    "@type": "Person",
+    "name": "Bp. Afri",
+    "jobTitle": "Supervisor"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="wrap">
+    <span><span class="dot"></span> Buka hari ini · 08.00 – 17.00 WIB</span>
+    <span>📍 Gondangrejo, Karanganyar · Jawa Tengah</span>
+    <span>💬 <a href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20tanya%20soal%20servis." target="_blank" rel="noopener">Chat WhatsApp</a></span>
+  </div>
+</div>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap">
+    <a href="#home" class="brand" aria-label="SANS Auto Four Wheel Drive">
+      <img class="logoimg" src="assets/media/logo-sans.png" alt="Logo SANS Auto Four Wheel Drive" width="58" height="58">
+      <span class="bt">
+        <span class="bn">SANS Auto Four Wheel Drive</span>
+        <span class="bs">Bengkel Mobil &amp; 4x4 · Karanganyar</span>
+      </span>
+    </a>
+
+    <nav class="menu" aria-label="Menu utama">
+      <a href="#layanan">Layanan</a>
+      <a href="#derek" style="color:#c2410c;font-weight:800">Derek</a>
+      <a href="#harga">Harga</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#booking">Booking</a>
+      <a href="#lokasi">Lokasi</a>
+      <a href="#facebook">Facebook</a>
+      <a href="#ulasan">Ulasan</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn btn-acc" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%20Four%20Wheel%20Drive%2C%20saya%20mau%20tanya%20soal%20servis%20mobil." target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.06c-.24.68-1.42 1.3-1.96 1.35-.54.05-1.05.24-3.55-.74-3.03-1.19-4.94-4.3-5.09-4.5-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.59-.37.79-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.2.32-.39.55-.2.22-.42.5-.29.72.12.22.55.91 1.19 1.47.82.73 1.5.96 1.72 1.06.22.1.35.09.48-.05.14-.15.6-.7.76-.94.15-.24.31-.2.52-.12.22.07 1.37.64 1.6.76.24.12.4.17.46.27.05.1.05.61-.19 1.29Z"/></svg>
+        <span class="wa-lbl">Chat WhatsApp</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="mobmenu" id="mobmenu">
+    <a href="#layanan">Layanan</a>
+    <a href="#derek" style="color:#c2410c;font-weight:800">Derek &amp; Darurat</a>
+    <a href="#kenapa">Kenapa Kami</a>
+    <a href="#harga">Estimasi Harga</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#foto">Foto Lokasi</a>
+    <a href="#papan">Papan Nama</a>
+    <a href="#booking">Booking Servis</a>
+    <a href="#lokasi">Lokasi &amp; Jam Buka</a>
+    <a href="#facebook">Facebook</a>
+    <a href="#ulasan">Ulasan Google</a>
+    <a href="#faq">FAQ</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home" style="padding:0">
+  <div class="bg" style="background-image:url('assets/media/hero-bengkel.jpg')"></div>
+  <div class="wrap">
+    <div class="eyebrow">Bengkel Mobil &amp; 4WD · Gondangrejo, Karanganyar</div>
+    <h1>Servis Mobil <span>Berani Tuntas</span><br class="hbr"> Sampai Akar Masalahnya.</h1>
+    <p class="lead">SANS Auto Four Wheel Drive melayani servis berkala, tune up, kaki-kaki, kelistrikan, AC, dan perawatan mobil 4x4 — dikerjakan mekanik berpengalaman dengan diagnosa scanner, transparan dari awal sampai serah terima.</p>
+    <div class="hero-cta">
+      <a class="btn btn-wa" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20booking%20servis.%20Mobil%3A%20%0AKeluhan%3A%20%0ARencana%20datang%3A%20" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.06c-.24.68-1.42 1.3-1.96 1.35-.54.05-1.05.24-3.55-.74-3.03-1.19-4.94-4.3-5.09-4.5-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.59-.37.79-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.2.32-.39.55-.2.22-.42.5-.29.72.12.22.55.91 1.19 1.47.82.73 1.5.96 1.72 1.06.22.1.35.09.48-.05.14-.15.6-.7.76-.94.15-.24.31-.2.52-.12.22.07 1.37.64 1.6.76.24.12.4.17.46.27.05.1.05.61-.19 1.29Z"/></svg>
+        Booking via WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20tanya%20soal%20servis%20mobil." target="_blank" rel="noopener">💬 Chat WhatsApp</a>
+    </div>
+    <div class="hero-tags">
+      <button class="tag" type="button" data-panel="mekanik"><span class="tic">✔</span> Mekanik Berpengalaman <span class="tmore">Lihat</span></button>
+      <button class="tag" type="button" data-panel="obd"><span class="tic">✔</span> Scanner Diagnostik OBD <span class="tmore">Lihat</span></button>
+      <button class="tag" type="button" data-panel="4x4"><span class="tic">✔</span> Spesialis Mobil 4x4 <span class="tmore">Lihat</span></button>
+      <button class="tag" type="button" data-panel="biaya"><span class="tic">✔</span> Estimasi Biaya di Depan <span class="tmore">Lihat</span></button>
+      <button class="tag tag-hot" type="button" data-panel="derek"><span class="tic">🚚</span> Derek &amp; Bantuan Darurat <span class="tmore">Lihat</span></button>
+    </div>
+    <div class="rating">
+      <span class="stars">★★★★★</span>
+      <span><b style="color:#1c1712">5,0 dari 22 ulasan</b> di Google Maps · dipercaya pelanggan Karanganyar, Solo &amp; sekitarnya</span>
+    </div>
+    <div class="sup-bar">
+      <span class="sup-lbl">Supervisor</span>
+      <span class="sup-name">Bp. Afri</span>
+      <span class="sup-role">Bisa dihubungi via WhatsApp</span>
+      <a class="sup-wa" href="https://wa.me/6281337980903?text=Halo%20Bp.%20Afri%20(supervisor%20SANS%20Auto)%2C%20saya%20mau%20tanya%20soal%20servis%20mobil." target="_blank" rel="noopener" aria-label="WhatsApp Bp. Afri, supervisor SANS Auto">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.06c-.24.68-1.42 1.3-1.96 1.35-.54.05-1.05.24-3.55-.74-3.03-1.19-4.94-4.3-5.09-4.5-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.59-.37.79-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.2.32-.39.55-.2.22-.42.5-.29.72.12.22.55.91 1.19 1.47.82.73 1.5.96 1.72 1.06.22.1.35.09.48-.05.14-.15.6-.7.76-.94.15-.24.31-.2.52-.12.22.07 1.37.64 1.6.76.24.12.4.17.46.27.05.1.05.61-.19 1.29Z"/></svg>
+        WA</a>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="strip">
+  <div class="wrap" style="padding:0">
+    <div class="grid">
+      <div class="cell">
+        <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <div><b>Senin–Sabtu 08.00–17.00</b><small>Konsultasi gratis lewat WhatsApp</small></div>
+      </div>
+      <div class="cell">
+        <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <div><b>Garansi Pengerjaan</b><small>Part &amp; jasa sesuai kesepakatan</small></div>
+      </div>
+      <div class="cell">
+        <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h18"/><path d="M6 17v3M18 17v3"/><path d="M7 17l2-6h6l2 6"/><circle cx="9" cy="19.5" r="1.6"/><circle cx="15" cy="19.5" r="1.6"/></svg></div>
+        <div><b>Servis Mobil &amp; 4WD</b><small>Dari city car sampai double cabin</small></div>
+      </div>
+      <div class="cell">
+        <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></div>
+        <div><b>Update Foto &amp; Video</b><small>Progress servis dilaporkan via WA</small></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LAYANAN -->
+<section id="layanan">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">Layanan Kami</div>
+      <h2>Satu bengkel untuk hampir semua kebutuhan mobil Anda.</h2>
+      <p class="lead">Kami menangani perawatan rutin sampai perbaikan yang bikin pusing — termasuk mobil 4x4 dan kendaraan kerja yang dipakai harian di medan berat.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card rv">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 1 5 5L9.5 21.5 2.5 21.5l0-7Z"/><path d="m14 7 3 3"/></svg></div>
+        <h3>Servis Berkala</h3>
+        <p>Paket perawatan sesuai kilometer: oli, filter, busi, dan pemeriksaan menyeluruh.</p>
+        <ul><li>Ganti oli mesin &amp; filter</li><li>Cek 20+ titik vital</li><li>Laporan kondisi kendaraan</li></ul>
+      </article>
+
+      <article class="card rv">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-4 3 8 2.5-5 1.5 3h5"/></svg></div>
+        <h3>Tune Up &amp; Performa</h3>
+        <p>Mesin kembali responsif, konsumsi BBM lebih wajar, tarikan terasa lagi.</p>
+        <ul><li>Bersih throttle body &amp; injektor</li><li>Setel klep / timing</li><li>Analisa emisi &amp; pembakaran</li></ul>
+      </article>
+
+      <article class="card rv">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+        <h3>Kaki-Kaki &amp; Kestabilan</h3>
+        <p>Setir bergetar, bunyi "gluduk-gluduk", atau mobil melayang? Ini tempatnya.</p>
+        <ul><li>Shockbreaker, karet-karet, ball joint</li><li>Bushing &amp; link stabilizer</li><li>Roda &amp; bearing</li></ul>
+      </article>
+
+      <article class="card rv">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M6 7h12"/><circle cx="12" cy="12" r="2.6"/><path d="M8 20h8"/></svg></div>
+        <h3>Sistem Rem</h3>
+        <p>Rem pakem adalah soal keselamatan, bukan soal selera.</p>
+        <ul><li>Kampas &amp; cakram rem</li><li>Bleeding minyak rem</li><li>Servis kaliper &amp; rem tangan</li></ul>
+      </article>
+
+      <article class="card rv">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M6 6l12 12M18 6 6 18"/><circle cx="12" cy="12" r="4.2"/></svg></div>
+        <h3>AC &amp; Kelistrikan</h3>
+        <p>AC tidak dingin, lampu redup, aki cepat habis — kita telusuri sampai sumbernya.</p>
+        <ul><li>Servis kompresor &amp; freon</li><li>Cek kebocoran sistem AC</li><li>Kelistrikan &amp; pengisian aki</li></ul>
+      </article>
+
+      <article class="card rv">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M7 9h4M7 13h7"/><circle cx="17" cy="9.5" r="1.4"/></svg></div>
+        <h3>Scanner Diagnostik OBD</h3>
+        <p>Lampu <em>check engine</em> menyala? Dibaca dulu lewat scanner, bukan tebak-tebakan.</p>
+        <ul><li>Baca &amp; hapus kode error</li><li>Analisa sensor &amp; ECU</li><li>Rekomendasi perbaikan jelas</li></ul>
+      </article>
+
+      <article class="card rv">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 15.5h19"/><path d="M4.5 15.5 7 9.5h10l2.5 6"/><circle cx="7.5" cy="17.8" r="2"/><circle cx="16.5" cy="17.8" r="2"/><path d="M9.5 6.5 12 4l2.5 2.5"/></svg></div>
+        <h3>Spesialis 4x4</h3>
+        <p>Perawatan khusus mobil penggerak empat roda untuk medan berat &amp; harian.</p>
+        <ul><li>Oli gardan, transfer case, differential</li><li>Cek sistem 4WD &amp; locking hub</li><li>Pemeriksaan underbody &amp; proteksi</li></ul>
+      </article>
+
+      <article class="card rv">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8a4 4 0 0 0 0 8"/><path d="M8.5 8.5 12 12l3.5-3.5"/></svg></div>
+        <h3>Ban, Balancing &amp; Cuci</h3>
+        <p>Sentuhan akhir supaya mobil nyaman dipakai dan enak dipandang.</p>
+        <ul><li>Bongkar-pasang &amp; tambal ban</li><li>Balancing &amp; rotasi ban</li><li>Cuci &amp; perawatan bodi</li></ul>
+      </article>
+
+      <article class="card rv">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></div>
+        <h3>Servis Kendaraan Kerja</h3>
+        <p>Pickup, double cabin, dan armada niaga — jadwal servis bisa disesuaikan agar operasional tidak berhenti.</p>
+        <ul><li>Perawatan armada berkala</li><li>Perbaikan darurat</li><li>Konsultasi biaya per unit</li></ul>
+      </article>
+
+      <article class="card rv" id="layanan-derek" style="border-color:rgba(242,101,34,.36);background:linear-gradient(165deg,#fff6ec,#ffffff)">
+        <div class="ico" style="background:rgba(242,101,34,.16)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16V7h11v9"/><path d="M13 10h4.5l4 4.5V16"/><circle cx="6.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/><path d="M8.5 18h6"/></svg></div>
+        <h3>Derek &amp; Bantuan Darurat</h3>
+        <p>Mobil mogok, kecelakaan, atau tidak bisa distarter? Kami bantu evakuasi kendaraan Anda.</p>
+        <ul><li>Derek / towing mobil mogok</li><li>Evakuasi setelah kecelakaan</li><li>Bantuan darurat di jalan</li></ul>
+        <a class="btn btn-acc" style="margin-top:16px;padding:10px 16px;font-size:.82rem" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20butuh%20DEREK.%20%0ALokasi%20mobil%3A%20%0AJenis%20mobil%3A%20%0AKondisi%3A%20" target="_blank" rel="noopener">Butuh Derek Sekarang</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DEREK & DARURAT -->
+<section id="derek" style="background:radial-gradient(800px 400px at 80% 0%,rgba(242,101,34,.13),transparent 65%),#ffffff;border-top:1px solid rgba(242,101,34,.20);border-bottom:1px solid rgba(242,101,34,.20)">
+  <div class="wrap">
+    <div class="split">
+      <div class="rv">
+        <div class="eyebrow" style="color:#ea580c">Layanan Derek</div>
+        <h2>Mobil mogok di jalan?<br><span style="color:var(--acc)">Kami jemput.</span></h2>
+        <p class="lead">Layanan derek dan bantuan darurat untuk mobil yang mogok, tidak bisa distarter, habis kecelakaan, atau rusak di perjalanan. Hubungi kami, kirim lokasi via WhatsApp, dan kendaraan Anda kami evakuasi ke bengkel.</p>
+
+        <div style="margin:24px 0 6px;display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+          <div style="background:rgba(242,101,34,.10);border:1px solid rgba(242,101,34,.32);border-radius:14px;padding:14px 18px">
+            <div style="font-size:.66rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#9a3412;margin-bottom:3px">Layanan Derek</div>
+            <div style="font-size:1.18rem;font-weight:900;letter-spacing:.01em;color:#9a3412">Chat WhatsApp</div>
+          </div>
+          <div class="fab-label" style="border-color:rgba(24,16,8,.16);color:#57514a;background:rgba(24,16,8,.05)">
+            <span class="dot" style="display:inline-block;margin-right:6px"></span>Bubble derek ada di kanan bawah
+          </div>
+        </div>
+
+        <div class="hero-cta" style="margin-top:20px">
+          <a class="btn btn-acc" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20butuh%20DEREK.%20%0ALokasi%20mobil%3A%20%0APatokan%20lokasi%3A%20%0AJenis%20mobil%3A%20%0AKondisi%20%2F%20keluhan%3A%20" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.06c-.24.68-1.42 1.3-1.96 1.35-.54.05-1.05.24-3.55-.74-3.03-1.19-4.94-4.3-5.09-4.5-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.59-.37.79-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.2.32-.39.55-.2.22-.42.5-.29.72.12.22.55.91 1.19 1.47.82.73 1.5.96 1.72 1.06.22.1.35.09.48-.05.14-.15.6-.7.76-.94.15-.24.31-.2.52-.12.22.07 1.37.64 1.6.76.24.12.4.17.46.27.05.1.05.61-.19 1.29Z"/></svg>
+            Chat Derek via WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20butuh%20DEREK." target="_blank" rel="noopener">💬 Chat Derek</a>
+        </div>
+      </div>
+
+      <div class="rv">
+        <div style="background:#fffaf4;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)">
+          <h3 style="margin-bottom:16px">Cara minta derek</h3>
+          <ul class="why-list" style="margin-top:0">
+            <li><span class="num">1</span><div><b>Hubungi kami</b><span>Chat WhatsApp lewat gelembung di kanan bawah. Sebutkan kondisi daruratnya.</span></div></li>
+            <li><span class="num">2</span><div><b>Kirim shareloc</b><span>Kirim titik lokasi lewat WhatsApp + patokan seperti nama jalan, SPBU, atau jembatan.</span></div></li>
+            <li><span class="num">3</span><div><b>Konfirmasi biaya</b><span>Kami infokan estimasi tarif derek sesuai jarak dan jenis kendaraan sebelum berangkat.</span></div></li>
+            <li><span class="num">4</span><div><b>Evakuasi ke bengkel</b><span>Kendaraan dibawa ke SANS Auto untuk diperiksa dan diperbaiki.</span></div></li>
+          </ul>
+          <div style="margin-top:18px;padding:13px 15px;border-radius:12px;background:rgba(245,158,11,.13);border:1px solid rgba(245,158,11,.30);font-size:.82rem;color:#e8d9b5">
+            <b style="color:#e08a00">Catatan:</b> tarif derek menyesuaikan jarak tempuh, jenis kendaraan, dan kondisi medan. Konfirmasi dulu via WhatsApp agar tidak ada biaya kejutan.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KENAPA KAMI -->
+<section id="kenapa" style="background:linear-gradient(180deg,#fff4e8,#ffffff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="split">
+      <div class="rv">
+        <div class="eyebrow">Kenapa SANS Auto</div>
+        <h2>Kami lebih suka bilang apa adanya daripada bikin Anda balik lagi.</h2>
+        <p class="lead">Bengkel kepercayaan dibangun dari hal sederhana: diagnosa yang benar, harga yang disepakati di awal, dan komunikasi yang jelas.</p>
+        <ul class="why-list">
+          <li><span class="num">01</span><div><b>Diagnosa dulu, eksekusi kemudian</b><span>Tidak ada penggantian part tanpa persetujuan Anda. Kami jelaskan temuan dan pilihannya.</span></div></li>
+          <li><span class="num">02</span><div><b>Estimasi biaya transparan</b><span>Harga jasa dan part diinformasikan sebelum pengerjaan dimulai.</span></div></li>
+          <li><span class="num">03</span><div><b>Mekanik yang paham 4x4</b><span>Paham karakter mobil harian sekaligus kendaraan yang sering diajak off-road.</span></div></li>
+          <li><span class="num">04</span><div><b>Lokasi mudah dijangkau</b><span>Dekat jalur Solo–Karanganyar, area Gondangrejo. Parkir lega, bisa menunggu dengan nyaman.</span></div></li>
+        </ul>
+        <div style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-acc" href="#booking">Booking Sekarang</a>
+          <a class="btn btn-ghost" href="#harga">Lihat Estimasi Harga</a>
+        </div>
+      </div>
+      <div class="rv">
+        <img src="assets/media/mekanik-kerja.jpg" alt="Mekanik SANS Auto Four Wheel Drive sedang mengerjakan mesin mobil" width="1100" height="733" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HARGA -->
+<section id="harga">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">Estimasi Harga</div>
+      <h2>Gambaran biaya, biar tidak ada kaget di akhir.</h2>
+      <p class="lead">Tabel berikut adalah kisaran harga jasa. Biaya part menyesuaikan tipe mobil dan merek yang dipilih.</p>
+    </div>
+    <div class="price-wrap rv">
+      <table class="ptable">
+        <thead>
+          <tr><th>Jenis Pekerjaan</th><th>Estimasi Jasa</th><th>Perkiraan Waktu</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Servis berkala (ringan)</td><td class="pr">Rp 75.000 – 150.000</td><td>± 45–60 menit</td></tr>
+          <tr><td>Ganti oli mesin + filter</td><td class="pr">Rp 50.000 – 90.000</td><td>± 30–45 menit</td></tr>
+          <tr><td>Tune up (bensin / diesel)</td><td class="pr">Rp 250.000 – 450.000</td><td>± 2–4 jam</td></tr>
+          <tr><td>Servis kaki-kaki (per titik)</td><td class="pr">Rp 80.000 – 200.000</td><td>± 1–2 jam</td></tr>
+          <tr><td>Servis rem (per roda)</td><td class="pr">Rp 60.000 – 150.000</td><td>± 45–90 menit</td></tr>
+          <tr><td>Servis AC (cuci &amp; isi freon)</td><td class="pr">Rp 200.000 – 450.000</td><td>± 2–3 jam</td></tr>
+          <tr><td>Scan diagnostik OBD</td><td class="pr">Rp 50.000 – 100.000</td><td>± 20–30 menit</td></tr>
+          <tr><td>Ganti oli gardan / transfer case (4x4)</td><td class="pr">Rp 120.000 – 250.000</td><td>± 1–2 jam</td></tr>
+          <tr><td>Balancing &amp; bongkar-pasang ban</td><td class="pr">Rp 25.000 – 60.000 / ban</td><td>± 15–25 menit</td></tr>
+          <tr style="background:rgba(242,101,34,.06)"><td><b style="color:#1c1712">Derek / towing</b> <span style="font-size:.78rem;color:#7a726a">(dalam kota)</span></td><td class="pr">Rp 150.000 – 400.000</td><td>Menyesuaikan jarak</td></tr>
+          <tr style="background:rgba(242,101,34,.06)"><td><b style="color:#1c1712">Derek luar kota</b> <span style="font-size:.78rem;color:#7a726a">(per km, konfirmasi)</span></td><td class="pr">Mulai Rp 7.000 / km</td><td>Sesuai rute</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note rv">* Harga bersifat estimasi dan dapat berbeda tergantung tipe kendaraan, tingkat kesulitan, dan harga part. Konfirmasi terbaru via <a href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20tanya%20estimasi%20biaya%20servis." target="_blank" rel="noopener" style="color:var(--acc-2);font-weight:700">WhatsApp</a>.</p>
+  </div>
+</section>
+
+<!-- ALUR -->
+<section style="background:#fff4e8;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sect-head center rv">
+      <div class="eyebrow">Alur Servis</div>
+      <h2>Empat langkah, tanpa drama.</h2>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h3>Booking &amp; Konsultasi</h3><p>Hubungi WhatsApp atau datang langsung. Ceritakan keluhan dan tipe mobil Anda.</p></div>
+      <div class="step rv"><div class="n">02</div><h3>Pemeriksaan</h3><p>Mekanik memeriksa kendaraan, termasuk scan OBD bila diperlukan, lalu menyampaikan temuan.</p></div>
+      <div class="step rv"><div class="n">03</div><h3>Persetujuan Biaya</h3><p>Anda setuju estimasi, kami kerjakan. Tanpa biaya kejutan di akhir.</p></div>
+      <div class="step rv"><div class="n">04</div><h3>Test Drive &amp; Serah Terima</h3><p>Hasil diuji sebelum diserahkan, plus saran perawatan berikutnya.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERI -->
+<section id="galeri">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">Galeri</div>
+      <h2>Suasana garasi &amp; jenis kendaraan yang kami tangani.</h2>
+    </div>
+    <div class="gal rv">
+      <figure>
+        <img src="assets/media/area-servis-mesin.jpg" alt="Area servis SANS Auto: pengerjaan mesin dengan engine hoist dan peralatan bengkel" loading="lazy" width="1100" height="976">
+        <figcaption>Area servis &amp; pengerjaan mesin — peralatan lengkap (foto asli)</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/media/antrian-kendaraan.jpg" alt="Antrian kendaraan di area bengkel SANS Auto pada malam hari" loading="lazy" width="1100" height="825">
+        <figcaption>Antrian kendaraan di area bengkel (foto asli)</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/media/bangunan-bengkel.jpg" alt="Bangunan bengkel SANS Auto Four Wheel Drive dilihat dari jalan" loading="lazy" width="1100" height="825">
+        <figcaption>Bengkel SANS Auto dilihat dari jalan (foto asli)</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="book" id="booking">
+  <div class="wrap">
+    <div class="book-grid">
+      <div class="rv">
+        <div class="eyebrow">Booking Servis</div>
+        <h2>Isi form singkat, langsung terhubung ke WhatsApp kami.</h2>
+        <p class="lead">Data yang Anda isi akan dirangkum otomatis menjadi pesan WhatsApp — tidak disimpan di server mana pun.</p>
+
+        <ul class="contact-list">
+          <li>
+            <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.1 4.2 2 2 0 0 1 3.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L7.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.9.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></div>
+            <div><b>WhatsApp Bengkel</b><a href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20tanya%20soal%20servis." target="_blank" rel="noopener">Chat WhatsApp</a></div>
+          </li>
+          <li>
+            <div class="ico" style="background:#fff1e2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg></div>
+            <div><b>Supervisor — Bp. Afri</b>
+              <a href="https://wa.me/6281337980903?text=Halo%20Bp.%20Afri%20(supervisor%20SANS%20Auto)%2C%20saya%20mau%20tanya%20soal%20servis%20mobil." target="_blank" rel="noopener">Hubungi via WhatsApp</a>
+              <span style="display:block;font-size:.76rem;color:#8e847c;margin-top:2px">Untuk koordinasi servis, keluhan, atau hal yang perlu ditangani langsung.</span>
+            </div>
+          </li>
+          <li>
+            <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><b>Alamat</b>Jl. Cempaka Raya Gang Goib, RT.015/RW.02, Balong, Wonorejo, Kec. Gondangrejo, Kab. Karanganyar, Jawa Tengah 57188</div>
+          </li>
+          <li>
+            <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div><b>Jam Operasional</b>
+              <table class="hours">
+                <tr><td>Senin – Jumat</td><td>08.00 – 17.00</td></tr>
+                <tr><td>Sabtu</td><td>08.00 – 17.00</td></tr>
+                <tr><td>Minggu &amp; hari libur</td><td>Dengan perjanjian</td></tr>
+              </table>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="form rv" id="bookForm" novalidate>
+        <div class="field">
+          <label for="nama">Nama</label>
+          <input id="nama" name="nama" type="text" placeholder="Nama Anda" required>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="mobil">Mobil &amp; Tahun</label>
+            <input id="mobil" name="mobil" type="text" placeholder="cth. Toyota Rush 2019" required>
+          </div>
+          <div class="field">
+            <label for="nopol">Nomor Polisi</label>
+            <input id="nopol" name="nopol" type="text" placeholder="cth. AD 1234 XY">
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="svcLayanan">Jenis Layanan</label>
+            <select id="svcLayanan" name="layanan">
+              <option>Servis berkala</option>
+              <option>Ganti oli &amp; filter</option>
+              <option>Tune up</option>
+              <option>Kaki-kaki</option>
+              <option>Sistem rem</option>
+              <option>AC &amp; kelistrikan</option>
+              <option>Scan diagnostik OBD</option>
+              <option>Perawatan 4x4 (gardan / transfer case)</option>
+              <option>Ban &amp; balancing</option>
+              <option>Derek / darurat di jalan</option>
+              <option>Lainnya / belum tahu</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="tanggal">Rencana Datang</label>
+            <input id="tanggal" name="tanggal" type="date">
+          </div>
+        </div>
+        <div class="field">
+          <label for="keluhan">Keluhan / Catatan</label>
+          <textarea id="keluhan" name="keluhan" placeholder="cth. Setir bergetar di atas 80 km/jam, bunyi klotok saat lewat polisi tidur."></textarea>
+        </div>
+        <button class="btn btn-wa" type="submit">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.06c-.24.68-1.42 1.3-1.96 1.35-.54.05-1.05.24-3.55-.74-3.03-1.19-4.94-4.3-5.09-4.5-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.59-.37.79-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.2.32-.39.55-.2.22-.42.5-.29.72.12.22.55.91 1.19 1.47.82.73 1.5.96 1.72 1.06.22.1.35.09.48-.05.14-.15.6-.7.76-.94.15-.24.31-.2.52-.12.22.07 1.37.64 1.6.76.24.12.4.17.46.27.05.1.05.61-.19 1.29Z"/></svg>
+          Kirim Booking via WhatsApp
+        </button>
+        <p class="form-note">Tidak perlu daftar akun. Pesan akan terbuka di aplikasi WhatsApp Anda.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- PAPAN NAMA -->
+<section id="papan" style="background:linear-gradient(180deg,#ffffff,#fff4e8);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="split">
+      <div class="rv">
+        <div class="eyebrow">Identitas Kami</div>
+        <h2>Papan nama yang jadi patokan pelanggan.</h2>
+        <p class="lead">Di mulut Gang Goib, papan biru <b style="color:#1c1712">SANS AUTO · FOR WHEEL DRIVE</b> dengan tulisan <b style="color:#9a3412">"BENGKEL MASUK"</b> dan panah penunjuk arah adalah tanda Anda sudah sampai di tempat yang benar.</p>
+        <ul class="why-list" style="margin-top:22px">
+          <li><span class="num">✓</span><div><b>Patokan visual yang jelas</b><span>Cari papan biru bergambar pikap 4x4 — posisinya tepat di mulut gang.</span></div></li>
+          <li><span class="num">✓</span><div><b>Mudah dihubungi</b><span>Kalau tersesat atau ragu, chat WhatsApp lewat gelembung di kanan bawah.</span></div></li>
+          <li><span class="num">✓</span><div><b>Silakan masuk</b><span>Panah mengarah ke area bengkel — kendaraan bisa langsung masuk.</span></div></li>
+        </ul>
+      </div>
+      <div class="rv">
+        <figure style="margin:0;position:relative">
+          <img src="assets/media/papan-nama.jpg" alt="Papan nama bengkel SANS AUTO FOR WHEEL DRIVE dengan tulisan BENGKEL MASUK dan panah penunjuk arah" loading="lazy"
+               style="width:100%;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow)">
+          <figcaption style="position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;font-size:.8rem;font-weight:700;color:#fff;border-radius:0 0 18px 18px;background:linear-gradient(0deg,rgba(28,20,12,.90),transparent)">
+            Papan nama asli di lokasi · Jl. Cempaka Raya Gang Goib
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FACEBOOK -->
+<section id="facebook" style="background:linear-gradient(180deg,#fff7ef,#ffffff);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">Media Sosial</div>
+      <h2>Ikuti aktivitas bengkel di Facebook.</h2>
+      <p class="lead">Dokumentasi pengerjaan, kendaraan yang masuk, dan info layanan terbaru kami bagikan lewat Facebook.</p>
+    </div>
+
+    <div class="fb-gal rv">
+      <div class="fb-gal-head">
+        <h3>Foto terbaru dari bengkel</h3>
+        <span>Ketuk foto untuk memperbesar · 6 foto</span>
+      </div>
+      <div class="fb-photos">
+          <button class="fb-ph" data-fb="0" aria-label="Detail mesin">
+            <img src="assets/media/fb-detail-mesin.jpg" alt="Detail mesin — SANS Auto Four Wheel Drive" width="600" height="450" loading="lazy" decoding="async">
+            <span class="fb-ph-cap"><b>Detail mesin</b><i>Bongkar-pasang mesin</i></span>
+          </button>
+          <button class="fb-ph" data-fb="1" aria-label="Servis mobil 4x4">
+            <img src="assets/media/fb-servis-4x4.jpg" alt="Servis mobil 4x4 — SANS Auto Four Wheel Drive" width="600" height="450" loading="lazy" decoding="async">
+            <span class="fb-ph-cap"><b>Servis mobil 4x4</b><i>Kendaraan 4x4 di area servis</i></span>
+          </button>
+          <button class="fb-ph" data-fb="2" aria-label="Papan nama bengkel">
+            <img src="assets/media/fb-papan-nama.jpg" alt="Papan nama bengkel — SANS Auto Four Wheel Drive" width="600" height="450" loading="lazy" decoding="async">
+            <span class="fb-ph-cap"><b>Papan nama bengkel</b><i>SANS Auto Four Wheel Drive</i></span>
+          </button>
+          <button class="fb-ph" data-fb="3" aria-label="Pengerjaan di bengkel">
+            <img src="assets/media/pengerjaan-bengkel.jpg" alt="Pengerjaan di bengkel — SANS Auto Four Wheel Drive" width="600" height="450" loading="lazy" decoding="async">
+            <span class="fb-ph-cap"><b>Pengerjaan di bengkel</b><i>Servis harian & perbaikan</i></span>
+          </button>
+          <button class="fb-ph" data-fb="4" aria-label="Bangunan bengkel">
+            <img src="assets/media/fb-bangunan.jpg" alt="Bangunan bengkel — SANS Auto Four Wheel Drive" width="600" height="450" loading="lazy" decoding="async">
+            <span class="fb-ph-cap"><b>Bangunan bengkel</b><i>Bengkel SANS Auto, Gondangrejo</i></span>
+          </button>
+          <button class="fb-ph" data-fb="5" aria-label="Akses masuk">
+            <img src="assets/media/akses-masuk.jpg" alt="Akses masuk — SANS Auto Four Wheel Drive" width="600" height="450" loading="lazy" decoding="async">
+            <span class="fb-ph-cap"><b>Akses masuk</b><i>Jalan menuju bengkel</i></span>
+          </button>
+      
+    </div>
+
+    <div class="sos-wrap rv">
+      <div class="sos-card">
+        <div class="sos-top">
+          <div class="sos-av">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="#1877f2"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.77l-.44 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94Z"/></svg>
+          </div>
+          <div>
+            <h3>SANS Auto Four Wheel Drive</h3>
+            <p class="sub">Halaman Facebook resmi</p>
+          </div>
+        </div>
+        <p class="lead">Lihat foto dan video terbaru dari bengkel — mulai dari servis harian, perawatan mobil 4x4, sampai evakuasi derek di jalan.</p>
+        <div class="sos-actions">
+          <a class="sos-btn" href="https://www.facebook.com/share/1A8ZKxpo3E/" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.77l-.44 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94Z"/></svg>
+            Kunjungi Facebook
+          </a>
+          <a class="sos-btn ghost" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20melihat%20Facebook%20bengkel%20dan%20mau%20tanya%20servis." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="sos-side">
+        <div class="sos-mini">
+          <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1877f2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m4 17 5-5 4 4 3-2.5 4 3.5"/><circle cx="9" cy="9.5" r="1.6"/></svg></div>
+          <div><b>Foto &amp; video pengerjaan</b><span>Update pekerjaan yang sedang berjalan di bengkel.</span></div>
+        </div>
+        <div class="sos-mini">
+          <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1877f2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M6 6l12 12M18 6 6 18"/><circle cx="12" cy="12" r="4.2"/></svg></div>
+          <div><b>Info layanan &amp; promo</b><span>Pengumuman jadwal, layanan baru, dan penawaran.</span></div>
+        </div>
+        <div class="sos-mini">
+          <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1877f2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></div>
+          <div><b>Bisa chat langsung</b><span>Tanya-tanya lewat Messenger, atau WhatsApp bila lebih nyaman.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ULASAN GOOGLE MAPS -->
+<section id="ulasan" style="background:radial-gradient(900px 420px at 85% 0%,rgba(245,158,11,.13),transparent 65%),#fff4e8;border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sect-head center rv">
+      <div class="eyebrow">Ulasan Pelanggan</div>
+      <h2>Kata mereka yang sudah datang.</h2>
+      <p class="lead">Ulasan asli dari listing Google Maps <b style="color:#1c1712">SANS auto 4Whell drive</b> — dikutip apa adanya, tanpa diedit.</p>
+    </div>
+
+    <div class="rev-top rv">
+      <div class="rev-score">
+        <div class="big">5,0<span>/5</span></div>
+        <div class="stars" style="color:var(--acc-2)">★★★★★</div>
+        <small>22 ulasan · Google Maps</small>
+        <div class="rev-bars">
+          <div class="rowb"><span>5</span><span class="bar"><i style="width:100%"></i></span><span>22</span></div>
+          <div class="rowb"><span>4</span><span class="bar"><i style="width:0%"></i></span><span>0</span></div>
+          <div class="rowb"><span>3</span><span class="bar"><i style="width:0%"></i></span><span>0</span></div>
+          <div class="rowb"><span>2</span><span class="bar"><i style="width:0%"></i></span><span>0</span></div>
+          <div class="rowb"><span>1</span><span class="bar"><i style="width:0%"></i></span><span>0</span></div>
+        </div>
+        <a class="btn btn-ghost" style="width:100%;padding:11px;font-size:.82rem" href="https://www.google.com/maps/place/SANS+auto+4Whell+drive/@-7.5305732,110.8365935,17z/data=!4m6!3m5!1s0x2e7a1795424f8ff3:0xd063f20c3c9b4312!8m2!3d-7.5305732!4d110.8365935!16s%2Fg%2F11r_ppfs73" target="_blank" rel="noopener">Baca semua 22 ulasan</a>
+      </div>
+
+      <div class="rev-grid">
+        <article class="rev-card">
+          <div class="rev-head">
+            <div class="rev-av">MP</div>
+            <div><b>mas Prass</b><small>Local Guide · 9 ulasan · 20 foto</small></div>
+          </div>
+          <div class="rev-stars">★★★★★ <small>4 tahun lalu</small></div>
+          <p class="rev-quote">tempat nya luas, meski didalem gamg tpi bamgunan nya cukup lega, bisa muat 8 mobil</p>
+          <div class="rev-owner"><b>Tanggapan pemilik</b>mereka siap untuk menjadi gila</div>
+        </article>
+
+        <article class="rev-card">
+          <div class="rev-head">
+            <div class="rev-av">AR</div>
+            <div><b>Abdul Rahman</b><small>3 ulasan · 4 foto</small></div>
+          </div>
+          <div class="rev-stars">★★★★★ <small>3 tahun lalu</small></div>
+          <p class="rev-quote">spesialis four whell drive ... pancenn handall jam terbangg antr propinsii👍👍👍👍👍</p>
+          <div class="rev-owner"><b>Tanggapan pemilik</b>makasih kyai sukses selalau b🙏🙏arokalloh</div>
+        </article>
+
+        <article class="rev-card">
+          <div class="rev-head">
+            <div class="rev-av">BP</div>
+            <div><b>Bambang Pradopo</b><small>1 ulasan · 3 foto</small></div>
+          </div>
+          <div class="rev-stars">★★★★★ <small>3 tahun lalu</small></div>
+          <p class="rev-quote">Joss kondang dobel cabin maintenance recomend</p>
+          <div class="rev-owner"><b>Tanggapan pemilik</b>bismillah boskuj jaga kesehatan dan jangan lupa bismillah</div>
+        </article>
+      </div>
+    </div>
+
+    <div class="rev-cta rv">
+      <a class="btn btn-acc" href="https://www.google.com/maps/place/SANS+auto+4Whell+drive/@-7.5305732,110.8365935,17z/data=!4m6!3m5!1s0x2e7a1795424f8ff3:0xd063f20c3c9b4312!8m2!3d-7.5305732!4d110.8365935!16s%2Fg%2F11r_ppfs73" target="_blank" rel="noopener">Lihat di Google Maps</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/place/SANS+auto+4Whell+drive/@-7.5305732,110.8365935,17z/data=!4m6!3m5!1s0x2e7a1795424f8ff3:0xd063f20c3c9b4312!8m2!3d-7.5305732!4d110.8365935!16s%2Fg%2F11r_ppfs73" target="_blank" rel="noopener">Tulis ulasan</a>
+      <a class="btn btn-wa" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20servis%20mobil." target="_blank" rel="noopener">Booking via WhatsApp</a>
+    </div>
+    <p class="note rv" style="text-align:center;max-width:70ch;margin-left:auto;margin-right:auto">
+      Kutipan ulasan diambil dari listing Google Maps per Desember 2026, ditampilkan apa adanya sesuai tulisan pemiliknya. Untuk ulasan terbaru atau membaca seluruh 22 ulasan, buka listing Google Maps di atas.
+    </p>
+  </div>
+</section>
+
+<!-- FOTO LOKASI -->
+<section id="foto" style="background:linear-gradient(180deg,#ffffff,#fff4e8);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">Foto Lokasi</div>
+      <h2>Lihat kondisi bengkel sebelum Anda datang.</h2>
+      <p class="lead">Dokumentasi asli bengkel: 2 foto dari listing Google Maps <b style="color:#1c1712">SANS auto 4Whell drive</b> (5,0 ★ · 22 ulasan) dan 4 sudut Street View di titik koordinat <b style="color:#9a3412">-7.530403, 110.836518</b>. Foto diperbarui berkala agar Anda tahu persis tempat yang akan Anda tuju.</p>
+    </div>
+    <div class="fotogrid rv" id="fotoGrid"></div>
+    <div class="foto-note rv">
+      <p><b style="color:#1c1712">Sumber foto:</b> listing Google Maps resmi "SANS auto 4Whell drive" (5,0 ★ · 22 ulasan). Video area bengkel dan titik shareloc presisi bisa diminta langsung lewat WhatsApp.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn btn-wa" style="padding:10px 16px;font-size:.82rem" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20boleh%20minta%20foto%20dan%20shareloc%20lokasi%20bengkel%3F" target="_blank" rel="noopener">Minta foto &amp; shareloc</a>
+        <a class="btn btn-ghost" style="padding:10px 16px;font-size:.82rem" href="https://www.google.com/maps/place/SANS+auto+4Whell+drive/@-7.5305732,110.8365935,17z/data=!4m6!3m5!1s0x2e7a1795424f8ff3:0xd063f20c3c9b4312!8m2!3d-7.5305732!4d110.8365935!16s%2Fg%2F11r_ppfs73" target="_blank" rel="noopener">Lihat 70 foto di Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOKASI -->
+<section class="map-sec" id="lokasi">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">Lokasi</div>
+      <h2>Mudah ditemukan, dekat jalur Solo–Karanganyar.</h2>
+      <p class="lead">Jl. Cempaka Raya Gang Goib, RT.015/RW.02, Balong, Wonorejo, Kec. Gondangrejo, Kabupaten Karanganyar, Jawa Tengah 57188.</p>
+    </div>
+    <div class="map-box rv">
+      <!-- Peta skematik: selalu tampil tanpa koneksi ke server peta -->
+      <svg class="smap" viewBox="0 0 1000 520" preserveAspectRatio="xMidYMid slice" role="img"
+           aria-label="Peta skematik lokasi SANS Auto Four Wheel Drive, Jl. Cempaka Raya Gang Goib, Balong, Wonorejo, Gondangrejo, Karanganyar">
+        <defs>
+          <linearGradient id="mapBg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#fff6ec"/><stop offset="1" stop-color="#fffaf4"/>
+          </linearGradient>
+          <pattern id="mapGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+            <path d="M44 0H0V44" fill="none" stroke="rgba(255,255,255,.045)" stroke-width="1"/>
+          </pattern>
+          <radialGradient id="pinGlow">
+            <stop offset="0" stop-color="#f26522" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#f26522" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+
+        <rect width="1000" height="520" fill="url(#mapBg)"/>
+        <rect width="1000" height="520" fill="url(#mapGrid)"/>
+
+        <!-- blok-area hijau (sawah / kebun) -->
+        <path d="M0 120 Q120 100 250 140 L250 300 Q120 275 0 310 Z" fill="rgba(37,120,72,.16)"/>
+        <path d="M700 330 Q840 300 1000 340 L1000 520 L700 520 Z" fill="rgba(37,120,72,.14)"/>
+        <path d="M320 30 Q460 10 560 40 L540 150 Q420 120 320 150 Z" fill="rgba(37,120,72,.12)"/>
+
+        <!-- jalur utama Solo - Karanganyar -->
+        <path d="M-30 505 C 190 465, 300 390, 425 305 C 555 218, 720 155, 1030 95"
+              fill="none" stroke="#e2d8cc" stroke-width="26" stroke-linecap="round"/>
+        <path d="M-30 505 C 190 465, 300 390, 425 305 C 555 218, 720 155, 1030 95"
+              fill="none" stroke="#d9cec1" stroke-width="18" stroke-linecap="round"/>
+        <path d="M-30 505 C 190 465, 300 390, 425 305 C 555 218, 720 155, 1030 95"
+              fill="none" stroke="rgba(30,25,20,.30)" stroke-width="1.6" stroke-dasharray="14 16"/>
+
+        <!-- Jl. Cempaka Raya -->
+        <path d="M425 305 C 490 292, 530 278, 575 272" fill="none" stroke="#e2d8cc" stroke-width="16" stroke-linecap="round"/>
+        <path d="M425 305 C 490 292, 530 278, 575 272" fill="none" stroke="#5b544c" stroke-width="10" stroke-linecap="round"/>
+
+        <!-- Gang Goib menuju bengkel -->
+        <path d="M575 272 C 620 266, 650 258, 676 250" fill="none" stroke="#f3ece3" stroke-width="9" stroke-linecap="round"/>
+
+        <!-- jalan lingkungan lain -->
+        <path d="M575 272 C 592 330, 600 380, 608 458" fill="none" stroke="rgba(24,16,8,.13)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M676 250 C 730 240, 790 224, 860 236" fill="none" stroke="rgba(24,16,8,.13)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M250 300 C 300 250, 330 190, 340 120" fill="none" stroke="rgba(24,16,8,.09)" stroke-width="4" stroke-linecap="round"/>
+
+        <!-- label jalan -->
+        <text x="340" y="432" fill="#5b544c" font-size="12" font-weight="700" letter-spacing="1.4"
+              transform="rotate(-20 340 432)" font-family="Arial, Helvetica, sans-serif">JL. RAYA SOLO – KARANGANYAR</text>
+        <text x="440" y="292" fill="#7a726a" font-size="11" font-weight="700" letter-spacing="1.1"
+              transform="rotate(-8 440 292)" font-family="Arial, Helvetica, sans-serif">JL. CEMPAKA RAYA</text>
+        <text x="590" y="250" fill="#e08a00" font-size="10.5" font-weight="800" letter-spacing="1"
+              transform="rotate(-8 590 250)" font-family="Arial, Helvetica, sans-serif">GG. GOIB</text>
+
+        <!-- label kawasan -->
+        <text x="40" y="60" fill="#9a9089" font-size="12" font-weight="800" letter-spacing="2.4" font-family="Arial, Helvetica, sans-serif">GONDANGREJO</text>
+        <text x="40" y="78" fill="#5b544c" font-size="10" font-weight="600" letter-spacing="1.6" font-family="Arial, Helvetica, sans-serif">KARANGANYAR · JAWA TENGAH</text>
+        <text x="300" y="200" fill="#a49a92" font-size="11" font-weight="700" letter-spacing="2" font-family="Arial, Helvetica, sans-serif">WONOREJO</text>
+        <text x="790" y="150" fill="#a49a92" font-size="11" font-weight="700" letter-spacing="2" font-family="Arial, Helvetica, sans-serif">BALONG</text>
+        <text x="600" y="492" fill="#8e847c" font-size="11" font-weight="800" letter-spacing="1.4" font-family="Arial, Helvetica, sans-serif">← SOLO</text>
+        <text x="836" y="196" fill="#8e847c" font-size="11" font-weight="800" letter-spacing="1.4" font-family="Arial, Helvetica, sans-serif">KARANGANYAR →</text>
+
+        <!-- penanda lokasi -->
+        <circle cx="676" cy="244" r="46" fill="url(#pinGlow)">
+          <animate attributeName="r" values="26;50;26" dur="3.2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".9;.15;.9" dur="3.2s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="676" cy="244" r="15" fill="rgba(242,101,34,.22)" stroke="rgba(242,101,34,.48)" stroke-width="1.2"/>
+        <g transform="translate(676 244)">
+          <path d="M0 6 C -8 -4 -14 -10 -14 -18 A 14 14 0 0 1 14 -18 C 14 -10 8 -4 0 6 Z"
+                fill="#f26522" stroke="#ffffff" stroke-width="2.2"/>
+          <circle cx="0" cy="-18" r="5" fill="#3d1a06"/>
+        </g>
+        <rect x="698" y="196" width="122" height="27" rx="13.5" fill="#f26522"/>
+        <text x="759" y="214" text-anchor="middle" fill="#3d1a06" font-size="11.5" font-weight="900"
+              letter-spacing=".9" font-family="Arial, Helvetica, sans-serif">SANS AUTO</text>
+        <text x="676" y="292" text-anchor="middle" fill="#ea580c" font-size="10" font-weight="800"
+              letter-spacing=".6" font-family="Arial, Helvetica, sans-serif">-7.530403, 110.836518</text>
+
+        <!-- kompas + skala -->
+        <g opacity=".55" transform="translate(944 52)">
+          <circle r="17" fill="none" stroke="rgba(30,25,20,.36)" stroke-width="1"/>
+          <path d="M0 -11 L4.5 4 L0 1 L-4.5 4 Z" fill="#ea580c"/>
+          <text y="-22" text-anchor="middle" fill="#7a726a" font-size="9" font-weight="800" font-family="Arial, sans-serif">N</text>
+        </g>
+        <g opacity=".45" transform="translate(842 484)">
+          <rect x="0" y="0" width="46" height="3" fill="#7a726a"/>
+          <rect x="46" y="0" width="46" height="3" fill="#d9cec1"/>
+          <text x="0" y="-6" fill="#7a726a" font-size="9" font-weight="700" font-family="Arial, sans-serif">0</text>
+          <text x="92" y="-6" text-anchor="end" fill="#7a726a" font-size="9" font-weight="700" font-family="Arial, sans-serif">500 m</text>
+        </g>
+      </svg>
+
+      <div class="map-card">
+        <b>SANS Auto Four Wheel Drive</b>
+        Jl. Cempaka Raya Gang Goib, RT.015/RW.02, Balong, Wonorejo, Kec. Gondangrejo, Kab. Karanganyar, Jawa Tengah 57188
+        <div style="margin-top:9px;display:inline-flex;align-items:center;gap:7px;background:rgba(242,101,34,.10);border:1px solid rgba(242,101,34,.26);border-radius:8px;padding:6px 10px;font-size:.74rem;font-weight:700;color:#9a3412">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          -7.530403011638889, 110.83651839618274
+        </div>
+        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn btn-acc" style="padding:9px 15px;font-size:.8rem" href="https://www.google.com/maps/search/?api=1&query=-7.530403011638889,110.83651839618274" target="_blank" rel="noopener">Buka di Google Maps</a>
+          <a class="btn btn-ghost" style="padding:9px 15px;font-size:.8rem" href="https://www.google.com/maps/dir/?api=1&destination=-7.530403011638889,110.83651839618274" target="_blank" rel="noopener">Rute</a>
+        </div>
+      </div>
+
+      <div class="map-bar">
+        <span class="lbl">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Skematik tata letak · koordinat presisi -7.530403, 110.836518
+        </span>
+        <div class="acts">
+          <button class="btn btn-ghost" type="button" id="copyAddr">Salin Alamat</button>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=-7.530403011638889,110.83651839618274" target="_blank" rel="noopener">Navigasi</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=-7.530403011638889,110.83651839618274" target="_blank" rel="noopener">Street View</a>
+          <a class="btn btn-wa" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20boleh%20dibantu%20share%20lokasi%20bengkel%3F" target="_blank" rel="noopener">Minta Shareloc</a>
+        </div>
+      </div>
+
+      <details class="gmap">
+        <summary>Lihat peta interaktif Google Maps pada koordinat presisi</summary>
+        <div id="gmapHolder">
+          <iframe title="Peta Google lokasi SANS Auto Four Wheel Drive" data-src="https://maps.google.com/maps?q=-7.530403011638889,110.83651839618274&amp;z=18&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <noscript><p style="padding:16px;margin:0;font-size:.83rem;color:#6e6660">Aktifkan JavaScript untuk memuat peta interaktif, atau gunakan tombol "Buka di Google Maps".</p></noscript>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap" style="max-width:900px">
+    <div class="sect-head center rv">
+      <div class="eyebrow">FAQ</div>
+      <h2>Pertanyaan yang sering ditanyakan.</h2>
+    </div>
+
+    <details class="faq rv"><summary>Apakah harus booking dulu sebelum datang?</summary><p>Tidak wajib. Namun untuk servis besar (tune up, kaki-kaki, AC) kami sarankan booking via WhatsApp agar slot mekanik dan lift sudah disiapkan sehingga Anda tidak menunggu lama.</p></details>
+    <details class="faq rv"><summary>Bisa bawa oli atau part sendiri?</summary><p>Bisa. Silakan informasikan saat konsultasi. Kami tetap akan memeriksa kesesuaian spesifikasi part dengan kendaraan Anda sebelum dipasang.</p></details>
+    <details class="faq rv"><summary>Apakah menerima semua merek mobil?</summary><p>Kami melayani sebagian besar merek mobil penumpang, MPV, SUV, pickup, dan double cabin yang beredar di Indonesia, termasuk kendaraan diesel dan 4x4.</p></details>
+    <details class="faq rv"><summary>Berapa lama pengerjaan servis berkala?</summary><p>Servis ringan dan ganti oli umumnya 30–60 menit. Tune up atau pekerjaan kaki-kaki bisa 2–4 jam tergantung kondisi dan ketersediaan part. Kami akan mengabari estimasi waktunya di awal.</p></details>
+    <details class="faq rv"><summary>Apakah ada garansi?</summary><p>Ada. Garansi jasa pengerjaan dan part mengikuti kesepakatan saat serah terima. Simpan nota servis Anda sebagai bukti klaim.</p></details>
+    <details class="faq rv"><summary>Bisa servis di hari Minggu?</summary><p>Di luar jam operasional biasa, kami bisa melayani dengan perjanjian terlebih dahulu. Hubungi kami lewat WhatsApp untuk mengatur jadwal.</p></details>
+    <details class="faq rv"><summary>Metode pembayaran apa saja yang diterima?</summary><p>Kami menerima pembayaran tunai dan transfer bank. Untuk pekerjaan besar, DP part dapat didiskusikan saat booking.</p></details>
+    <details class="faq rv" style="border-color:rgba(242,101,34,.30)"><summary>Bagaimana cara memanggil layanan derek?</summary><p>Klik <a href="#derek" style="color:var(--acc-2);font-weight:700">gelembung derek</a> atau bubble derek di kanan bawah halaman. Kirim shareloc, jenis mobil, dan kondisi kendaraan. Tarif derek dikonfirmasi sebelum kami berangkat.</p></details>
+    <details class="faq rv" style="border-color:rgba(242,101,34,.30)"><summary>Apakah derek bisa ke luar kota?</summary><p>Bisa, dengan perhitungan tarif per kilometer dan konfirmasi terlebih dahulu. Untuk jarak jauh kami juga bisa merekomendasikan opsi evakuasi yang paling efisien.</p></details>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="band">
+  <div class="wrap">
+    <h2>Mobil rewel? Mending dicek sekarang daripada nambah parah.</h2>
+    <p>Konsultasi gratis lewat WhatsApp — ceritakan keluhannya, kami bantu arahkan.</p>
+    <div class="btns">
+      <a class="btn" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20konsultasi%20keluhan%20mobil%20saya." target="_blank" rel="noopener">Chat WhatsApp</a>
+      <a class="btn" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20tanya%20soal%20servis." target="_blank" rel="noopener" style="background:rgba(255,255,255,.85);color:#3d1a06;border:2px solid rgba(242,101,34,.35)">Chat Derek &amp; Bengkel</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px">
+          <img class="logoimg sm" src="assets/media/logo-sans.png" alt="Logo SANS Auto" width="38" height="38">
+          <span class="bt"><span class="bn">SANS Auto Four Wheel Drive</span><span class="bs">Bengkel Mobil &amp; 4x4 · Karanganyar</span></span>
+        </div>
+        <p>Bengkel mobil dan 4x4 di Gondangrejo, Karanganyar. Servis berkala, tune up, kaki-kaki, AC, kelistrikan, dan scanner diagnostik.</p>
+        <p style="margin:0 0 6px"><a href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20tanya%20soal%20servis." target="_blank" rel="noopener" style="color:var(--acc-2);font-weight:800">Chat WhatsApp</a></p>
+        <p style="margin:0;font-size:.82rem;color:#cbbaa9">Supervisor <b style="color:#fff">Bp. Afri</b> ·
+          <a href="https://wa.me/6281337980903?text=Halo%20Bp.%20Afri%20(supervisor%20SANS%20Auto)%2C%20saya%20mau%20tanya%20soal%20servis%20mobil." target="_blank" rel="noopener" style="color:var(--acc-2);font-weight:800">WhatsApp</a>
+        </p>
+      </div>
+      <div>
+        <h4>Layanan</h4>
+        <ul>
+          <li><a href="#layanan">Servis Berkala</a></li>
+          <li><a href="#layanan">Tune Up</a></li>
+          <li><a href="#layanan">Kaki-Kaki</a></li>
+          <li><a href="#layanan">AC &amp; Kelistrikan</a></li>
+          <li><a href="#layanan">Spesialis 4x4</a></li>
+          <li><a href="#derek" style="color:#ea580c">Derek &amp; Darurat</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#harga">Estimasi Harga</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+          <li><a href="#booking">Booking Servis</a></li>
+          <li><a href="#lokasi">Lokasi</a></li>
+          <li><a href="#ulasan">Ulasan Google</a></li>
+          <li><a href="#papan">Papan Nama</a></li>
+          <li><a href="#facebook">Facebook</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Alamat</h4>
+        <p style="margin:0 0 10px">Jl. Cempaka Raya Gang Goib, RT.015/RW.02, Balong, Wonorejo, Kec. Gondangrejo, Kabupaten Karanganyar, Jawa Tengah 57188</p>
+        <p style="margin:0 0 12px">Senin – Sabtu: 08.00 – 17.00<br>Minggu: dengan perjanjian</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn btn-wa" style="padding:10px 16px;font-size:.82rem" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20booking%20servis." target="_blank" rel="noopener">WhatsApp Kami</a>
+          <a class="btn" style="padding:10px 16px;font-size:.82rem;background:#1877f2;color:#fff" href="https://www.facebook.com/share/1A8ZKxpo3E/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="yr">2026</span> SANS Auto Four Wheel Drive. Semua hak dilindungi.</span>
+      <span>Gondangrejo · Karanganyar · Jawa Tengah</span>
+    </div>
+  </div>
+</footer>
+
+<!-- DATA PANEL DARI BADGE -->
+<div class="info-overlay" id="infoOverlay" role="dialog" aria-modal="true" aria-labelledby="infoTitle" aria-hidden="true">
+  <div class="info-card" role="document">
+    <div class="info-head">
+      <div class="ico" id="infoIco"></div>
+      <div style="min-width:0">
+        <h3 id="infoTitle">—</h3>
+        <p id="infoSub">—</p>
+      </div>
+      <button class="info-close" id="infoClose" type="button" aria-label="Tutup">✕</button>
+    </div>
+    <div class="info-body" id="infoBody"></div>
+  </div>
+</div>
+
+<!-- FLOATING WHATSAPP BUBBLES -->
+<div class="wa-stack" id="waStack">
+
+  <!-- ===== BUBBLE 1: WHATSAPP BENGKEL ===== -->
+  <div class="wa-panel" id="waPanel" role="dialog" aria-label="Chat WhatsApp SANS Auto">
+    <div class="wa-head">
+      <div class="av">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#5b544c"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.06c-.24.68-1.42 1.3-1.96 1.35-.54.05-1.05.24-3.55-.74-3.03-1.19-4.94-4.3-5.09-4.5-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.59-.37.79-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.2.32-.39.55-.2.22-.42.5-.29.72.12.22.55.91 1.19 1.47.82.73 1.5.96 1.72 1.06.22.1.35.09.48-.05.14-.15.6-.7.76-.94.15-.24.31-.2.52-.12.22.07 1.37.64 1.6.76.24.12.4.17.46.27.05.1.05.61-.19 1.29Z"/></svg>
+      </div>
+      <div>
+        <b>SANS Auto Four Wheel Drive</b>
+        <small>● Online · balas cepat</small>
+      </div>
+    </div>
+    <div class="wa-body">
+      <div class="bubble">
+        Halo! 👋 Mau servis mobil atau tanya-tanya dulu? Pilih salah satu di bawah, langsung terhubung ke WhatsApp kami.
+        <small>Balas cepat · jam kerja 08.00–17.00</small>
+      </div>
+      <div class="wa-quick">
+        <a href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20booking%20servis.%20%0AMobil%3A%20%0AKeluhan%3A%20%0AHari%2Ftanggal%3A%20" target="_blank" rel="noopener">Booking servis <span>→</span></a>
+        <a href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20tanya%20estimasi%20biaya%20servis%20untuk%20mobil%20saya." target="_blank" rel="noopener">Tanya estimasi biaya <span>→</span></a>
+        <a href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20perawatan%20mobil%204x4.%20Mobil%3A%20" target="_blank" rel="noopener">Perawatan mobil 4x4 <span>→</span></a>
+        <a href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20tanya%20lokasi%20bengkel." target="_blank" rel="noopener">Tanya lokasi &amp; jam buka <span>→</span></a>
+      </div>
+      <a class="wa-btn-main" href="https://wa.me/6281326299906" target="_blank" rel="noopener">Buka WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- ===== BUBBLE 2: WHATSAPP DEREK ===== -->
+  <div class="wa-panel wa-panel--derek" id="derekPanel" role="dialog" aria-label="Chat WhatsApp Derek SANS Auto">
+    <div class="wa-head">
+      <div class="av" style="background:rgba(255,255,255,.94)">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#5b544c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16V7h11v9"/><path d="M13 10h4.5l4 4.5V16"/><circle cx="6.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/><path d="M8.5 18h6"/></svg>
+      </div>
+      <div>
+        <b>Derek &amp; Darurat</b>
+        <small>● Siaga · hubungi sekarang</small>
+      </div>
+    </div>
+    <div class="wa-body">
+      <div class="bubble">
+        Mobil mogok atau butuh derek? 🚚 Kirim lokasi &amp; jenis mobil, kami bantu evakuasi.
+        <small>WA Derek · 24 jam dengan perjanjian</small>
+      </div>
+      <div class="derek-num">
+        <div><small>Layanan Derek</small>Siaga via WhatsApp</div>
+        <span aria-hidden="true" style="display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(242,101,34,.18);border:1px solid rgba(242,101,34,.42)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#e08a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.1 4.2 2 2 0 0 1 3.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L7.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.9.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        </span>
+      </div>
+      <div class="wa-quick">
+        <a href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20butuh%20DEREK%20sekarang.%20%0ALokasi%20saya%3A%20%0APatokan%20lokasi%3A%20%0AJenis%20mobil%3A%20%0AKondisi%20%2F%20keluhan%3A%20" target="_blank" rel="noopener" style="border-color:rgba(242,101,34,.38);background:rgba(242,101,34,.12);color:#9a3412">🚚 Butuh derek sekarang <span>→</span></a>
+        <a href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20mobil%20saya%20mogok%20dan%20tidak%20bisa%20distarter.%20%0ALokasi%3A%20%0AJenis%20mobil%3A%20" target="_blank" rel="noopener" style="border-color:rgba(242,101,34,.38);background:rgba(242,101,34,.12);color:#9a3412">Mobil mogok / tidak bisa start <span>→</span></a>
+        <a href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20butuh%20evakuasi%20kendaraan%20pasca%20kecelakaan.%20%0ALokasi%3A%20%0AJenis%20mobil%3A%20" target="_blank" rel="noopener" style="border-color:rgba(242,101,34,.38);background:rgba(242,101,34,.12);color:#9a3412">Evakuasi pasca kecelakaan <span>→</span></a>
+        <a href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20tanya%20tarif%20derek%20untuk%20jarak%20dan%20mobil%20saya." target="_blank" rel="noopener" style="border-color:rgba(242,101,34,.38);background:rgba(242,101,34,.12);color:#9a3412">Tanya tarif derek <span>→</span></a>
+      </div>
+      <a class="wa-btn-main" href="https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20butuh%20DEREK.%20%0ALokasi%20mobil%3A%20%0AJenis%20mobil%3A%20%0AKondisi%3A%20" target="_blank" rel="noopener">Chat WA Derek</a>
+    </div>
+  </div>
+
+  <!-- ===== BUBBLE DEREK ===== -->
+  <div class="fab-row">
+    <span class="fab-label">🚚 Butuh derek? Klik di sini</span>
+    <button class="fab-derek" id="derekFab" aria-label="Buka chat WhatsApp derek" aria-expanded="false">
+      <svg class="ic-truck" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#3d1a06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 16V7h11v9"/><path d="M13 10h4.5l4 4.5V16"/><circle cx="6.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/><path d="M8.5 18h6"/></svg>
+      <svg class="ic-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3d1a06" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+    </button>
+  </div>
+
+  <!-- ===== BUBBLE WHATSAPP UTAMA ===== -->
+  <div class="fab-row">
+    <span class="fab-label" style="border-color:rgba(37,211,102,.45);color:#0b6b3a">💬 Chat bengkel</span>
+    <button class="wa-fab" id="waFab" aria-label="Buka chat WhatsApp SANS Auto" aria-expanded="false">
+      <svg width="31" height="31" viewBox="0 0 24 24" fill="#064e2b" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.06c-.24.68-1.42 1.3-1.96 1.35-.54.05-1.05.24-3.55-.74-3.03-1.19-4.94-4.3-5.09-4.5-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.59-.37.79-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.2.32-.39.55-.2.22-.42.5-.29.72.12.22.55.91 1.19 1.47.82.73 1.5.96 1.72 1.06.22.1.35.09.48-.05.14-.15.6-.7.76-.94.15-.24.31-.2.52-.12.22.07 1.37.64 1.6.76.24.12.4.17.46.27.05.1.05.61-.19 1.29Z"/></svg>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#064e2b" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      <span class="wa-badge">2</span>
+    </button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var WA = "6281326299906";
+
+  /* tahun */
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  /* mobile menu */
+  var burger = document.getElementById('burger');
+  var mob = document.getElementById('mobmenu');
+  burger.addEventListener('click', function(){
+    var open = mob.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mob.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mob.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    });
+  });
+
+  /* ===== floating whatsapp bubbles (2 kanal: bengkel & derek) ===== */
+  if(window.__waStackInit){ /* sudah terpasang */ } else {
+  window.__waStackInit = true;
+  var WAW = "6281326299906";
+  var panWa   = document.getElementById('waPanel');
+  var panDk   = document.getElementById('derekPanel');
+  var fabWa   = document.getElementById('waFab');
+  var fabDk   = document.getElementById('derekFab');
+  var badge   = fabWa ? fabWa.querySelector('.wa-badge') : null;
+  var autoShown = false, clicked = false;
+
+  function setPanel(panel, fab, open){
+    if(!panel || !fab) return;
+    panel.classList.toggle('open', open);
+    panel.setAttribute('aria-hidden', open ? 'false' : 'true');
+    fab.classList.toggle('open', open);
+    fab.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  function closeAll(){ setPanel(panWa, fabWa, false); setPanel(panDk, fabDk, false); }
+  function togglePair(panel, fab){
+    var isOpen = panel && panel.classList.contains('open');
+    closeAll();
+    if(!isOpen) setPanel(panel, fab, true);
+    clicked = true;
+    if(badge) badge.style.display = 'none';
+  }
+
+  if(fabWa) fabWa.addEventListener('click', function(e){ e.stopPropagation(); togglePair(panWa, fabWa); });
+  if(fabDk) fabDk.addEventListener('click', function(e){ e.stopPropagation(); togglePair(panDk, fabDk); });
+
+  /* klik di luar menutup */
+  document.addEventListener('click', function(e){
+    var stack = document.getElementById('waStack');
+    if(stack && !stack.contains(e.target)) closeAll();
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeAll(); });
+
+  /* tampilkan bubble bengkel sekali otomatis */
+  setTimeout(function(){
+    if(!autoShown && !clicked){
+      autoShown = true;
+      setPanel(panWa, fabWa, true);
+      setTimeout(function(){ if(!clicked) setPanel(panWa, fabWa, false); }, 9000);
+    }
+  }, 6000);
+
+  /* tombol "Butuh Derek Sekarang" -> buka panel derek */
+  document.querySelectorAll('a[href="#derek-panel"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      closeAll();
+      setPanel(panDk, fabDk, true);
+      clicked = true;
+      if(badge) badge.style.display = 'none';
+    });
+  });
+
+  } /* end __waStackInit */
+
+
+  /* ===== DATA PANEL: badge hero -> panel informasi ===== */
+  var INFO = {
+    mekanik: {
+      ico:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 1 5 5L9.5 21.5 2.5 21.5l0-7Z"/><path d="m14 7 3 3"/></svg>',
+      title:'Mekanik Berpengalaman',
+      sub:'Tim yang menangani mobil harian sampai kendaraan kerja dan 4x4.',
+      facts:[['Derek','4x4 & 2WD'],['Unit','Mobil · Pickup'],['Pengerjaan','Bergaransi']],
+      list:[
+        ['Diagnosa sebelum eksekusi','Kami periksa dan jelaskan temuan lebih dulu. Tidak ada penggantian part tanpa persetujuan Anda.'],
+        ['Paham mobil 4x4','Gardan, transfer case, differential, dan sistem penggerak empat roda ditangani sesuai prosedur.'],
+        ['Melayani kendaraan kerja','Pickup, double cabin, dan armada niaga — jadwal bisa disesuaikan agar operasional tidak berhenti.'],
+        ['Laporan progres','Pengerjaan dikabari lewat WhatsApp, termasuk foto kondisi part yang diganti.']
+      ],
+      actions:[['wa','Konsultasi Mekanik'],['wa2','Booking Servis']]
+    },
+    obd: {
+      ico:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M7 9h4M7 13h7"/><circle cx="17" cy="9.5" r="1.4"/></svg>',
+      title:'Scanner Diagnostik OBD',
+      sub:'Lampu check engine menyala? Dibaca lewat scanner, bukan tebak-tebakan.',
+      facts:[['Waktu','20–30 mnt'],['Biaya','Rp 50–100rb'],['Hasil','Kode error']],
+      list:[
+        ['Baca & hapus kode error','Kode tersimpan (DTC) dibaca dari ECU, dijelaskan artinya dalam bahasa awam.'],
+        ['Analisa sensor & aktuator','Pemeriksaan data live: sensor O2, MAF/MAP, suhu, dan koreksi bahan bakar.'],
+        ['Rekomendasi jelas','Anda dapat urutan perbaikan prioritas — mana yang mendesak, mana yang bisa menyusul.'],
+        ['Cocok untuk pra-beli mobil bekas','Cek riwayat error sebelum membeli unit second.']
+      ],
+      price:[['Scan diagnostik OBD','Rp 50.000 – 100.000'],['Scan + analisa sensor','Rp 100.000 – 150.000']],
+      actions:[['wa3','Tanya Scan OBD'],['wa','Booking Servis']]
+    },
+    '4x4': {
+      ico:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 15.5h19"/><path d="M4.5 15.5 7 9.5h10l2.5 6"/><circle cx="7.5" cy="17.8" r="2"/><circle cx="16.5" cy="17.8" r="2"/><path d="M9.5 6.5 12 4l2.5 2.5"/></svg>',
+      title:'Spesialis Mobil 4x4',
+      sub:'Perawatan khusus penggerak empat roda — untuk medan berat maupun pemakaian harian.',
+      facts:[['Rating','5,0 / 5'],['Ulasan','22 Google'],['Fokus','4WD & 2WD']],
+      list:[
+        ['Oli gardan & transfer case','Penggantian sesuai spesifikasi kendaraan, termasuk differential depan-belakang.'],
+        ['Cek sistem 4WD','Pengujian fungsi 4H/4L, locking hub, dan actuator penggerak.'],
+        ['Pemeriksaan underbody','Proteksi, bushing, dan komponen kaki-kaki yang paling tertekan di medan berat.'],
+        ['Rekomendasi perawatan berkala','Jadwal servis disesuaikan dengan pemakaian: harian, kerja, atau off-road.']
+      ],
+      price:[['Oli gardan / transfer case','Rp 120.000 – 250.000'],['Servis kaki-kaki (per titik)','Rp 80.000 – 200.000']],
+      actions:[['wa4','Konsultasi 4x4'],['wa','Booking Servis']]
+    },
+    biaya: {
+      ico:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18l-3.5-2-3.5 2-3.5-2L5 21Z"/><path d="M9 8h6M9 12h6"/></svg>',
+      title:'Estimasi Biaya di Depan',
+      sub:'Harga jasa dan part disepakati sebelum pengerjaan dimulai.',
+      facts:[['Langkah','1. Cek · 2. Sepakat'],['Biaya','Tanpa kejutan'],['Bayar','Tunai / transfer']],
+      list:[
+        ['Pemeriksaan awal dulu','Kendaraan diperiksa, temuan dan pilihan perbaikan dijelaskan lengkap.'],
+        ['Persetujuan sebelum eksekusi','Pengerjaan hanya dimulai setelah Anda setuju estimasi.'],
+        ['Harga part dikonfirmasi','Harga menyesuaikan tipe mobil dan merek part yang Anda pilih (ori / aftermarket).'],
+        ['DP untuk pekerjaan besar','Pekerjaan berat bisa memakai DP part, didiskusikan saat booking.']
+      ],
+      price:[['Servis berkala','Rp 75.000 – 150.000'],['Ganti oli + filter','Rp 50.000 – 90.000'],['Tune up','Rp 250.000 – 450.000'],['Servis AC','Rp 200.000 – 450.000']],
+      actions:[['wa5','Tanya Estimasi'],['#harga','Lihat Tabel Lengkap']]
+    },
+    derek: {
+      ico:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16V7h11v9"/><path d="M13 10h4.5l4 4.5V16"/><circle cx="6.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/><path d="M8.5 18h6"/></svg>',
+      title:'Derek & Bantuan Darurat',
+      sub:'Mobil mogok, tidak bisa distarter, atau pasca kecelakaan — kami evakuasi.',
+      facts:[['WA Derek','Tersedia'],['Area','Solo · Karanganyar'],['Luar kota','Bisa, per km']],
+      list:[
+        ['Derek / towing mobil mogok','Evakuasi ke bengkel untuk diperiksa dan diperbaiki.'],
+        ['Evakuasi pasca kecelakaan','Mobil tidak layak jalan bisa diangkut dengan aman.'],
+        ['Bantuan darurat di jalan','Tidak bisa start, ban kempes berat, atau masalah lain di perjalanan.'],
+        ['Cara cepat','Kirim shareloc + patokan lokasi + jenis mobil lewat WhatsApp, tarif dikonfirmasi sebelum berangkat.']
+      ],
+      price:[['Derek dalam kota','Rp 150.000 – 400.000'],['Derek luar kota','Mulai Rp 7.000 / km']],
+      actions:[['waDerek','Chat WA Derek'],['#harga','Lihat Tarif Derek']],
+      note:'Tarif derek menyesuaikan jarak tempuh, jenis kendaraan, dan kondisi medan. Konfirmasi dulu via WhatsApp agar tidak ada biaya kejutan.'
+    }
+  };
+
+  var LINK = {
+    wa:      ['https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20konsultasi%20soal%20servis%20mobil.','WhatsApp'],
+    wa2:     ['https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20booking%20servis.%20%0AMobil%3A%20%0AKeluhan%3A%20','WhatsApp'],
+    wa3:     ['https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20scan%20diagnostik%20OBD.%20Lampu%20check%20engine%20menyala.%20Mobil%3A%20','WhatsApp'],
+    wa4:     ['https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20konsultasi%20perawatan%20mobil%204x4.%20Mobil%3A%20','WhatsApp'],
+    wa5:     ['https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20mau%20tanya%20estimasi%20biaya%20servis.%20Mobil%3A%20%0AKeluhan%3A%20','WhatsApp'],
+    waDerek: ['https://wa.me/6281326299906?text=Halo%20SANS%20Auto%2C%20saya%20butuh%20DEREK.%20%0ALokasi%20mobil%3A%20%0APatokan%3A%20%0AJenis%20mobil%3A%20','WhatsApp'],
+    '#harga':['#harga','Lihat Tabel Lengkap']
+  };
+
+  var ov=document.getElementById('infoOverlay'), iT=document.getElementById('infoTitle'),
+      iS=document.getElementById('infoSub'), iB=document.getElementById('infoBody'),
+      iIco=document.getElementById('infoIco'), iClose=document.getElementById('infoClose');
+  var lastFocus=null;
+
+  function renderInfo(key){
+    var d=INFO[key]; if(!d) return;
+    iIco.innerHTML=d.ico; iT.textContent=d.title; iS.textContent=d.sub;
+    var html='<ul>';
+    d.list.forEach(function(it){ html+='<li><span class="b"></span><span><b>'+it[0]+'</b> — '+it[1]+'</span></li>'; });
+    html+='</ul>';
+    if(d.facts){
+      html+='<div class="info-facts">';
+      d.facts.forEach(function(f){ html+='<div><b>'+f[0]+'</b><small>'+f[1]+'</small></div>'; });
+      html+='</div>';
+    }
+    if(d.price){
+      html+='<div class="info-price"><table>';
+      d.price.forEach(function(p){ html+='<tr><td>'+p[0]+'</td><td>'+p[1]+'</td></tr>'; });
+      html+='</table></div>';
+    }
+    html+='<div class="info-actions">';
+    d.actions.forEach(function(a,idx){
+      var L=LINK[a[0]]||['#','Tutup'];
+      var cls = (a[0]==='#harga') ? 'btn btn-ghost'
+              : (a[0]==='waDerek') ? 'btn btn-acc' : 'btn btn-wa';
+      var tgt = (a[0]==='#harga') ? '' : ' target="_blank" rel="noopener"';
+      html+='<a class="'+cls+'" href="'+L[0]+'"'+tgt+' data-act="'+a[0]+'">'+a[1]+'</a>';
+    });
+    html+='</div>';
+    if(d.note) html+='<p class="info-note">'+d.note+'</p>';
+    iB.innerHTML=html;
+    iB.scrollTop=0;
+  }
+
+  function openInfo(key, trigger){
+    if(!ov) return;
+    lastFocus=trigger||null;
+    renderInfo(key);
+    ov.classList.add('open'); ov.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    setTimeout(function(){ iClose.focus(); },60);
+  }
+  function closeInfo(){
+    if(!ov) return;
+    ov.classList.remove('open'); ov.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+    if(lastFocus) lastFocus.focus();
+  }
+
+  document.querySelectorAll('[data-panel]').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      openInfo(btn.getAttribute('data-panel'), btn);
+    });
+  });
+  if(iClose) iClose.addEventListener('click', closeInfo);
+  if(ov) ov.addEventListener('click', function(e){ if(e.target===ov) closeInfo(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeInfo(); });
+  /* tombol "Lihat Tabel Lengkap" -> tutup panel lalu scroll */
+  if(iB) iB.addEventListener('click', function(e){
+    var a=e.target.closest('a[data-act="#harga"]');
+    if(a){ closeInfo(); }
+  });
+
+  /* booking form -> WhatsApp */
+  var form = document.getElementById('bookForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var get = function(id){
+      var el = document.getElementById(id);
+      return el && el.value ? el.value.trim() : '';
+    };
+    var nama = get('nama'), mobil = get('mobil');
+    if(!nama || !mobil){
+      if(!nama) document.getElementById('nama').focus();
+      else document.getElementById('mobil').focus();
+      var first = !nama ? document.getElementById('nama') : document.getElementById('mobil');
+      first.style.borderColor = '#5b544c';
+      setTimeout(function(){ first.style.borderColor = ''; }, 2200);
+      return;
+    }
+    var lines = [
+      'Halo SANS Auto Four Wheel Drive, saya mau booking servis.',
+      '',
+      'Nama     : ' + nama,
+      'Mobil    : ' + mobil,
+      'Nopol    : ' + (get('nopol') || '-'),
+      'Layanan  : ' + get('svcLayanan'),
+      'Tanggal  : ' + (get('tanggal') || 'menyesuaikan'),
+      'Keluhan  : ' + (get('keluhan') || '-'),
+      '',
+      'Mohon info ketersediaan slot dan estimasi biayanya. Terima kasih.'
+    ];
+    var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(lines.join('\n'));
+    window.open(url, '_blank', 'noopener');
+  });
+
+  /* ===== FOTO LOKASI =====
+     Tambahkan path foto asli ke array FOTO di bawah, urut sesuai SLOT.
+     Contoh: FOTO = ['assets/bengkel-1.jpg','assets/bengkel-2.jpg', ...]
+     Slot yang belum ada fotonya otomatis tampil sebagai kerangka. */
+  var SLOT = [
+    {label:'Tampak depan bengkel', ket:'Pintu masuk, kanopi &amp; papan nama'},
+    {label:'Bangunan bengkel', ket:'Dinding bata &amp; area sekitar'},
+    {label:'Akses masuk Gang Goib', ket:'Jalan gang menuju bengkel'},
+    {label:'Jalan menuju bengkel', ket:'Patokan sebelum sampai lokasi'},
+    {label:'Area servis (malam)', ket:'Antrian kendaraan &amp; pengerjaan'},
+    {label:'Pengerjaan mesin', ket:'Turun mesin &amp; overhaul'}
+  ];
+  var FOTO = [
+    'assets/media/foto-bengkel-1.jpg',
+    'assets/media/foto-bengkel-2.jpg',
+    'assets/media/foto-bengkel-3.jpg',
+    'assets/media/foto-bengkel-4.jpg',
+    'assets/media/foto-bengkel-5.jpg',
+    'assets/media/foto-bengkel-6.jpg'
+  ];
+
+  var grid = document.getElementById('fotoGrid');
+  if(grid){
+    SLOT.forEach(function(s, i){
+      var fig = document.createElement('figure');
+      fig.className = 'foto';
+      var src = FOTO[i];
+      if(src){
+        var img = document.createElement('img');
+        img.src = src; img.alt = s.label + ' — SANS Auto Four Wheel Drive';
+        img.loading = 'lazy';
+        fig.appendChild(img);
+        fig.insertAdjacentHTML('beforeend',
+          '<figcaption>' + s.label + '</figcaption>');
+      } else {
+        fig.insertAdjacentHTML('beforeend',
+          '<div class="ph">' +
+            '<span class="badge-slot">Slot foto</span>' +
+            '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#a49a92" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="9" cy="11" r="1.8"/><path d="m4 17 5-5 4 4 3-2.5 4 3.5"/></svg>' +
+            '<b>' + s.label + '</b>' +
+            '<small>' + s.ket + '</small>' +
+          '</div>');
+      }
+      grid.appendChild(fig);
+    });
+  }
+
+  /* salin alamat */
+  var copyBtn = document.getElementById('copyAddr');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var addr = 'SANS Auto Four Wheel Drive, Jl. Cempaka Raya Gang Goib, RT.015/RW.02, Balong, Wonorejo, Kec. Gondangrejo, Kabupaten Karanganyar, Jawa Tengah 57188';
+      var done = function(){
+        copyBtn.textContent = 'Alamat tersalin ✓';
+        setTimeout(function(){ copyBtn.textContent = 'Salin Alamat'; }, 2200);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(addr).then(done, done);
+      } else {
+        var t = document.createElement('textarea');
+        t.value = addr; document.body.appendChild(t); t.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(t); done();
+      }
+    });
+  }
+
+  /* muat peta Google hanya saat dibuka */
+  var gmap = document.querySelector('details.gmap');
+  if(gmap){
+    gmap.addEventListener('toggle', function(){
+      var f = document.querySelector('#gmapHolder iframe');
+      if(gmap.open && f && !f.getAttribute('src')){
+        f.setAttribute('src', f.getAttribute('data-src'));
+      }
+    });
+  }
+
+  /* reveal on scroll */
+  var items = document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
+    items.forEach(function(el, i){
+      el.style.transitionDelay = (Math.min(i % 4, 3) * 70) + 'ms';
+      io.observe(el);
+    });
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<div class="fb-lb" id="fbLb" role="dialog" aria-modal="true" aria-label="Galeri foto bengkel">
+  <button class="fb-lb-x" id="fbLbX" aria-label="Tutup">&times;</button>
+  <button class="fb-lb-nav fb-lb-prev" id="fbLbPrev" aria-label="Foto sebelumnya">&#8249;</button>
+  <button class="fb-lb-nav fb-lb-next" id="fbLbNext" aria-label="Foto berikutnya">&#8250;</button>
+  <figure>
+    <img id="fbLbImg" src="" alt="">
+    <figcaption id="fbLbCap"></figcaption>
+  </figure>
+</div>
+
+<script>
+(function(){
+  var lb=document.getElementById('fbLb'), img=document.getElementById('fbLbImg'),
+      cap=document.getElementById('fbLbCap'), ths=[].slice.call(document.querySelectorAll('.fb-ph')),
+      cur=0;
+  if(!lb||!ths.length) return;
+  var data=ths.map(function(t){
+    var i=t.querySelector('img');
+    return {src:i.getAttribute('src'), alt:i.getAttribute('alt'),
+            cap:t.querySelector('.fb-ph-cap b').textContent,
+            sub:t.querySelector('.fb-ph-cap i').textContent};
+  });
+  function show(n){
+    cur=(n+data.length)%data.length;
+    img.src=data[cur].src; img.alt=data[cur].alt;
+    cap.innerHTML=''; var b=document.createElement('b'); b.textContent=data[cur].cap;
+    var s=document.createElement('span'); s.textContent=data[cur].sub;
+    cap.appendChild(b); cap.appendChild(s);
+  }
+  function open(n){ show(n); lb.classList.add('open'); document.body.style.overflow='hidden'; }
+  function close(){ lb.classList.remove('open'); document.body.style.overflow=''; ths[cur].focus({preventScroll:true}); }
+  ths.forEach(function(t,i){ t.addEventListener('click',function(){ open(i); }); });
+  document.getElementById('fbLbX').addEventListener('click',close);
+  document.getElementById('fbLbPrev').addEventListener('click',function(e){ e.stopPropagation(); show(cur-1); });
+  document.getElementById('fbLbNext').addEventListener('click',function(e){ e.stopPropagation(); show(cur+1); });
+  lb.addEventListener('click',function(e){ if(e.target===lb||e.target.tagName==='FIGURE') close(); });
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape') close();
+    else if(e.key==='ArrowLeft') show(cur-1);
+    else if(e.key==='ArrowRight') show(cur+1);
+  });
+})();
+</script>
+
+
+
+<script>
+/* ===== Cegah auto-zoom iOS & lompatan layout ===== */
+(function(){
+  // iOS: scroll ke field yang difokus tidak tertutup keyboard
+  document.addEventListener('focusin',function(e){
+    var t=e.target;
+    if(t&&/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName)){
+      setTimeout(function(){ t.scrollIntoView({block:'center',behavior:'smooth'}); },260);
+    }
+  });
+  // Simpan tinggi viewport nyata untuk browser yang belum dukung dvh
+  function setVH(){ document.documentElement.style.setProperty('--vh',(window.innerHeight*0.01)+'px'); }
+  setVH(); window.addEventListener('resize',setVH); window.addEventListener('orientationchange',setVH);
+})();
+</script>
+</body>
+</html>
